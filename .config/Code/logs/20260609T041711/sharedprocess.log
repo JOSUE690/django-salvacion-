@@ -1,0 +1,27 @@
+2026-06-09 04:17:14.032 [info] Started initializing default profile extensions in extensions installation folder. file:///home/alumnos/.vscode/extensions
+2026-06-09 04:17:14.130 [warning] Failed to create default profile extensions manifest in extensions installation folder. file:///home/alumnos/.vscode/extensions Unable to create file 'vscode-userdata:/home/alumnos/.vscode/extensions/extensions.json' that already exists when overwrite flag is not set
+2026-06-09 04:17:14.130 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/alumnos/.vscode/extensions
+2026-06-09 04:33:11.267 [info] Getting Manifest... ms-python.python
+2026-06-09 04:33:11.402 [info] Installing extension: ms-python.python {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/alumnos/.vscode/extensions/extensions.json","path":"/home/alumnos/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.123.0","date":"2026-06-03T11:29:03+02:00"}}
+2026-06-09 04:33:12.044 [info] Getting Manifest... ms-python.vscode-pylance
+2026-06-09 04:33:12.054 [info] Getting Manifest... ms-python.vscode-python-envs
+2026-06-09 04:33:12.064 [info] Getting Manifest... ms-python.debugpy
+2026-06-09 04:33:12.078 [info] Installing extension: ms-python.vscode-pylance {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/alumnos/.vscode/extensions/extensions.json","path":"/home/alumnos/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.123.0","date":"2026-06-03T11:29:03+02:00"},"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-06-09 04:33:12.079 [info] Installing extension: ms-python.vscode-python-envs {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/alumnos/.vscode/extensions/extensions.json","path":"/home/alumnos/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.123.0","date":"2026-06-03T11:29:03+02:00"},"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-06-09 04:33:12.079 [info] Installing extension: ms-python.debugpy {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/alumnos/.vscode/extensions/extensions.json","path":"/home/alumnos/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.123.0","date":"2026-06-03T11:29:03+02:00"},"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-06-09 04:33:17.984 [info] Extension signature verification result for ms-python.vscode-python-envs: Success. Internal Code: 0. Executed: true. Duration: 1776ms.
+2026-06-09 04:33:18.391 [info] Extracted extension to file:///home/alumnos/.vscode/extensions/ms-python.vscode-python-envs-1.30.0-linux-x64: ms-python.vscode-python-envs
+2026-06-09 04:33:18.400 [info] Renamed to /home/alumnos/.vscode/extensions/ms-python.vscode-python-envs-1.30.0-linux-x64
+2026-06-09 04:33:19.158 [info] Extension signature verification result for ms-python.debugpy: Success. Internal Code: 0. Executed: true. Duration: 785ms.
+2026-06-09 04:33:19.194 [info] Extension signature verification result for ms-python.vscode-pylance: Success. Internal Code: 0. Executed: true. Duration: 888ms.
+2026-06-09 04:33:19.652 [info] Extracted extension to file:///home/alumnos/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64: ms-python.debugpy
+2026-06-09 04:33:19.670 [info] Renamed to /home/alumnos/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64
+2026-06-09 04:33:19.722 [info] Extension signature verification result for ms-python.python: Success. Internal Code: 0. Executed: true. Duration: 886ms.
+2026-06-09 04:33:21.441 [info] Extracted extension to file:///home/alumnos/.vscode/extensions/ms-python.python-2026.4.0-linux-x64: ms-python.python
+2026-06-09 04:33:21.535 [info] Renamed to /home/alumnos/.vscode/extensions/ms-python.python-2026.4.0-linux-x64
+2026-06-09 04:33:23.974 [info] Extracted extension to file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1: ms-python.vscode-pylance
+2026-06-09 04:33:24.199 [info] Renamed to /home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1
+2026-06-09 04:33:24.221 [info] Extension installed successfully: ms-python.vscode-python-envs vscode-userdata:/home/alumnos/.vscode/extensions/extensions.json
+2026-06-09 04:33:24.221 [info] Extension installed successfully: ms-python.debugpy vscode-userdata:/home/alumnos/.vscode/extensions/extensions.json
+2026-06-09 04:33:24.221 [info] Extension installed successfully: ms-python.python vscode-userdata:/home/alumnos/.vscode/extensions/extensions.json
+2026-06-09 04:33:24.221 [info] Extension installed successfully: ms-python.vscode-pylance vscode-userdata:/home/alumnos/.vscode/extensions/extensions.json

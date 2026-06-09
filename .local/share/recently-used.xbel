@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/alumnos/TMP/CONGELAR%20robusto.txt" added="2026-04-27T16:52:59.741852Z" modified="2026-04-27T16:52:59.741857Z" visited="2026-04-27T16:52:59.741853Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-04-27T16:52:59.741855Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/TMP/DESCONGELAR%20robusto.txt" added="2026-04-27T16:54:25.815735Z" modified="2026-04-27T16:54:25.815742Z" visited="2026-04-27T16:54:25.815736Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-04-27T16:54:25.815739Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/TMP/GRUBFIX%20robusto.txt" added="2026-04-27T16:55:01.301243Z" modified="2026-04-27T16:55:01.301249Z" visited="2026-04-27T16:55:01.301245Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-04-27T16:55:01.301246Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Downloads/Caza_Martin_Informe_de_la_practica-2.pdf" added="2026-06-05T08:08:20.454933Z" modified="2026-06-05T08:12:06.352359Z" visited="2026-06-05T08:08:20.454933Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-05T08:12:06.352352Z" count="2"/>
+          <bookmark:application name="snap.brave" exec="&apos;gio open %u&apos;" modified="2026-06-05T08:12:06.328089Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///work/alumnos/descargas/Martin_Caza_Informe_de_Redes.pdf" added="2026-06-05T08:10:00.559117Z" modified="2026-06-05T08:12:17.693228Z" visited="2026-06-05T08:10:00.559119Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-05T08:12:17.693221Z" count="2"/>
+          <bookmark:application name="snap.brave" exec="&apos;gio open %u&apos;" modified="2026-06-05T08:12:17.670134Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///work/alumnos/descargas/Practica%20de%20redes%20Martin_Caza.pkt" added="2026-06-05T08:10:21.315823Z" modified="2026-06-05T08:12:30.013327Z" visited="2026-06-05T08:10:21.315826Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-etherpeek"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-05T08:12:30.013324Z" count="2"/>
+          <bookmark:application name="snap.brave" exec="&apos;gio open %u&apos;" modified="2026-06-05T08:12:30.004972Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///work/alumnos/descargas/tabajo%20de%20redes%20de%20datos_Martin_caza.pkt" added="2026-06-05T08:10:41.135317Z" modified="2026-06-05T08:12:35.343455Z" visited="2026-06-05T08:10:41.135319Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-etherpeek"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-05T08:12:35.343449Z" count="2"/>
+          <bookmark:application name="snap.brave" exec="&apos;gio open %u&apos;" modified="2026-06-05T08:12:35.319550Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Martin_Caza_Practica_Ethernet.pdf" added="2026-06-05T08:48:35.702617Z" modified="2026-06-05T08:54:07.556750Z" visited="2026-06-05T08:48:35.702619Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-05T08:54:07.556745Z" count="2"/>
+          <bookmark:application name="snap.brave" exec="&apos;gio open %u&apos;" modified="2026-06-05T08:54:07.548239Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Martin_Caza_Taller_SSH.pdf" added="2026-06-05T08:48:40.660241Z" modified="2026-06-05T08:54:18.759364Z" visited="2026-06-05T08:48:40.660242Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-05T08:54:18.759359Z" count="2"/>
+          <bookmark:application name="snap.brave" exec="&apos;gio open %u&apos;" modified="2026-06-05T08:54:18.741003Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Downloads/Practica%20de%20redes%20Martin_Caza.pkt" added="2026-06-05T08:50:39.930590Z" modified="2026-06-05T08:51:10.859571Z" visited="2026-06-05T08:50:39.930593Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-etherpeek"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;wireshark %f&apos;" modified="2026-06-05T08:51:10.859551Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Downloads/CiscoPacketTracer_900_win_64bit.exe" added="2026-06-05T08:52:57.141327Z" modified="2026-06-05T08:52:57.392113Z" visited="2026-06-05T08:52:57.141328Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-05T08:52:57.141332Z" count="1"/>
+          <bookmark:application name="snap.brave" exec="&apos;gio open %u&apos;" modified="2026-06-05T08:52:57.392106Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2004-15-54.png" added="2026-06-09T09:15:54.533141Z" modified="2026-06-09T09:15:54.533143Z" visited="2026-06-09T09:15:54.533142Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T09:15:54.533142Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2004-23-16.png" added="2026-06-09T09:23:16.673331Z" modified="2026-06-09T09:23:16.673334Z" visited="2026-06-09T09:23:16.673332Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T09:23:16.673332Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2004-25-23.png" added="2026-06-09T09:25:23.231949Z" modified="2026-06-09T09:25:23.231951Z" visited="2026-06-09T09:25:23.231949Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T09:25:23.231949Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2004-25-34.png" added="2026-06-09T09:25:34.574555Z" modified="2026-06-09T09:25:34.574557Z" visited="2026-06-09T09:25:34.574555Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T09:25:34.574555Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2004-25-53.png" added="2026-06-09T09:25:53.284863Z" modified="2026-06-09T09:25:53.284865Z" visited="2026-06-09T09:25:53.284864Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T09:25:53.284864Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2004-32-34.png" added="2026-06-09T09:32:34.497318Z" modified="2026-06-09T09:32:34.497322Z" visited="2026-06-09T09:32:34.497319Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T09:32:34.497319Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2004-41-52.png" added="2026-06-09T09:41:52.104297Z" modified="2026-06-09T09:41:52.104299Z" visited="2026-06-09T09:41:52.104298Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T09:41:52.104298Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2004-44-27.png" added="2026-06-09T09:44:27.595333Z" modified="2026-06-09T09:44:27.595337Z" visited="2026-06-09T09:44:27.595334Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T09:44:27.595334Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2004-53-50.png" added="2026-06-09T09:53:50.556430Z" modified="2026-06-09T09:53:50.556431Z" visited="2026-06-09T09:53:50.556430Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T09:53:50.556430Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2005-04-44.png" added="2026-06-09T10:04:44.947468Z" modified="2026-06-09T10:04:44.947471Z" visited="2026-06-09T10:04:44.947468Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T10:04:44.947469Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2005-20-35.png" added="2026-06-09T10:20:35.560278Z" modified="2026-06-09T10:20:35.560280Z" visited="2026-06-09T10:20:35.560278Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T10:20:35.560278Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2005-20-57.png" added="2026-06-09T10:20:57.505092Z" modified="2026-06-09T10:20:57.505094Z" visited="2026-06-09T10:20:57.505092Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T10:20:57.505093Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2005-21-12.png" added="2026-06-09T10:21:12.922732Z" modified="2026-06-09T10:21:12.922734Z" visited="2026-06-09T10:21:12.922733Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T10:21:12.922733Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2005-21-35.png" added="2026-06-09T10:21:35.004918Z" modified="2026-06-09T10:21:35.004920Z" visited="2026-06-09T10:21:35.004919Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T10:21:35.004919Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2005-21-54.png" added="2026-06-09T10:21:54.613761Z" modified="2026-06-09T10:21:54.613762Z" visited="2026-06-09T10:21:54.613761Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T10:21:54.613761Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2005-21-58.png" added="2026-06-09T10:21:58.015814Z" modified="2026-06-09T10:21:58.015815Z" visited="2026-06-09T10:21:58.015814Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T10:21:58.015814Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2005-22-10.png" added="2026-06-09T10:22:10.570660Z" modified="2026-06-09T10:22:10.570664Z" visited="2026-06-09T10:22:10.570661Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T10:22:10.570663Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2005-22-50.png" added="2026-06-09T10:22:50.873916Z" modified="2026-06-09T10:22:50.873917Z" visited="2026-06-09T10:22:50.873916Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T10:22:50.873916Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2005-23-33.png" added="2026-06-09T10:23:33.965728Z" modified="2026-06-09T10:23:33.965730Z" visited="2026-06-09T10:23:33.965728Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T10:23:33.965729Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2005-24-55.png" added="2026-06-09T10:24:55.467241Z" modified="2026-06-09T10:24:55.467243Z" visited="2026-06-09T10:24:55.467242Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T10:24:55.467242Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/Pictures/Screenshots/Screenshot%20from%202026-06-09%2005-36-04.png" added="2026-06-09T10:36:04.972805Z" modified="2026-06-09T10:36:04.972806Z" visited="2026-06-09T10:36:04.972805Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-06-09T10:36:04.972805Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

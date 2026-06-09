@@ -1,0 +1,10 @@
+2026-06-09 04:17:12.019 [info] StorageMainService: creating application shared storage
+2026-06-09 04:17:12.023 [info] update#setState idle
+2026-06-09 04:17:12.147 [info] [shared storage] Creating shared storage database at '/home/alumnos/.vscode-shared/sharedStorage/state.vscdb' (wasCreated: true)
+2026-06-09 04:17:12.149 [info] [shared storage] Initializing fallback application storage (path: /home/alumnos/.config/Code/User/globalStorage/state.vscdb)
+2026-06-09 04:17:12.156 [info] [shared storage] Fallback application storage initialized with 3 items
+2026-06-09 04:17:42.023 [info] update#setState checking for updates
+2026-06-09 04:17:42.024 [info] update#setState idle
+2026-06-09 04:45:30.066 [info] Extension host with pid 7573 exited with code: 0, signal: unknown.
+2026-06-09 05:17:42.025 [info] update#setState checking for updates
+2026-06-09 05:17:42.035 [info] update#setState idle

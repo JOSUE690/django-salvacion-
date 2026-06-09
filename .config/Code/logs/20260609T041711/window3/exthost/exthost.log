@@ -1,0 +1,154 @@
+2026-06-09 04:21:37.192 [info] Extension host with pid 7573 started
+2026-06-09 04:21:37.192 [info] Skipping acquiring lock for /home/alumnos/.config/Code/User/workspaceStorage/5e28f1926343c0996b874b19477ee5b1.
+2026-06-09 04:21:37.324 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-06-09 04:21:37.348 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-06-09 04:21:37.423 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-06-09 04:21:37.431 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-06-09 04:21:37.479 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-06-09 04:21:37.572 [info] Eager extensions activated
+2026-06-09 04:21:37.622 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-06-09 04:21:37.624 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-06-09 04:33:24.910 [info] ExtensionService#_doActivateExtension ms-python.vscode-python-envs, startup: false, activationEvent: 'onLanguage:python'
+2026-06-09 04:33:25.049 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'onLanguage:python', root cause: ms-python.debugpy
+2026-06-09 04:33:25.363 [info] ExtensionService#_doActivateExtension ms-python.vscode-pylance, startup: false, activationEvent: 'onLanguage:python'
+2026-06-09 04:33:26.998 [info] ExtensionService#_doActivateExtension ms-python.debugpy, startup: false, activationEvent: 'onLanguage:python'
+2026-06-09 04:33:28.887 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-06-09 04:33:29.911 [warning] DiagnosticCollection with name 'Pylance' does already exist.
+2026-06-09 04:33:29.951 [warning] DiagnosticCollection with name 'Pylance' does already exist.
+2026-06-09 04:36:00.537 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2026-06-09 04:45:30.041 [info] Extension host terminating: received terminate message from renderer
+2026-06-09 04:45:30.060 [error] An error occurred when disposing the subscriptions for extension 'ms-python.vscode-python-envs':
+2026-06-09 04:45:30.060 [error] Error: Channel has been closed
+	at r (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:537:3935)
+	at Object.error (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:537:4394)
+	at Object.dispose (/home/alumnos/.vscode/extensions/ms-python.vscode-python-envs-1.30.0-linux-x64/dist/extension.js:2:557403)
+	at /home/alumnos/.vscode/extensions/ms-python.vscode-python-envs-1.30.0-linux-x64/dist/extension.js:2:556163
+	at Array.forEach (<anonymous>)
+	at A.dispose (/home/alumnos/.vscode/extensions/ms-python.vscode-python-envs-1.30.0-linux-x64/dist/extension.js:2:556150)
+	at En (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:429:736)
+	at XP._fn (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:534:18391)
+	at XP.dispose (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:429:1248)
+	at SP._deactivate (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:534:14708)
+	at file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:534:12010
+	at Array.map (<anonymous>)
+	at SP._deactivateAll (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:534:11998)
+	at SP.terminate (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:534:12349)
+	at i.terminate (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:536:1072)
+	at Qs (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:833:11733)
+	at up.value (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:833:9880)
+	at E._deliver (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3562)
+	at ls.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:433:8437)
+	at MessagePortMain.<anonymous> (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:833:8115)
+	at MessagePortMain.emit (node:events:509:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2934)
+2026-06-09 04:45:30.062 [error] TypeError: Cannot read properties of undefined (reading 'subscriptions')
+	at Object.te [as deactivate] (/home/alumnos/.vscode/extensions/ms-python.vscode-python-envs-1.30.0-linux-x64/dist/extension.js:2:741102)
+	at SP._deactivate (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:534:14483)
+	at file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:534:12010
+	at Array.map (<anonymous>)
+	at SP._deactivateAll (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:534:11998)
+	at SP.terminate (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:534:12349)
+	at i.terminate (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:536:1072)
+	at Qs (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:833:11733)
+	at up.value (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:833:9880)
+	at E._deliver (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3562)
+	at ls.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:433:8437)
+	at MessagePortMain.<anonymous> (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:833:8115)
+	at MessagePortMain.emit (node:events:509:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2934)
+2026-06-09 04:45:30.064 [info] Extension host with pid 7573 exiting with code 0
+2026-06-09 04:45:30.839 [info] Extension host with pid 10587 started
+2026-06-09 04:45:30.839 [info] Skipping acquiring lock for /home/alumnos/.config/Code/User/workspaceStorage/1db36526417c36443deacf68023152a2.
+2026-06-09 04:45:30.854 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-06-09 04:45:30.901 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-06-09 04:45:30.914 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-06-09 04:45:30.934 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'onLanguage:python', root cause: ms-python.debugpy
+2026-06-09 04:45:31.096 [info] ExtensionService#_doActivateExtension ms-python.vscode-pylance, startup: false, activationEvent: 'onLanguage:python'
+2026-06-09 04:45:31.439 [info] ExtensionService#_doActivateExtension ms-python.vscode-python-envs, startup: false, activationEvent: 'onLanguage:python'
+2026-06-09 04:45:31.478 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2026-06-09 04:45:31.499 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-06-09 04:45:31.508 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-06-09 04:45:31.521 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2026-06-09 04:45:31.880 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-06-09 04:45:31.937 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-06-09 04:45:31.981 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-06-09 04:45:32.079 [info] Eager extensions activated
+2026-06-09 04:45:32.131 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-06-09 04:45:32.133 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-06-09 04:45:32.182 [info] ExtensionService#_doActivateExtension ms-python.debugpy, startup: false, activationEvent: 'onLanguage:python'
+2026-06-09 04:45:35.156 [warning] DiagnosticCollection with name 'Pylance' does already exist.
+2026-06-09 04:45:35.213 [warning] DiagnosticCollection with name 'Pylance' does already exist.
+2026-06-09 04:45:35.786 [error] Error: illegal state - object is disposed
+	at i._checkDisposed (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:558:103612)
+	at i.delete (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:558:103025)
+	at DiagnosticRequestor.forgetDocument (/home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/vendor.bundle.js:39:73655)
+	at DiagnosticFeatureProviderImpl.cleanUpDocument (/home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/vendor.bundle.js:39:88126)
+	at up.value (/home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/vendor.bundle.js:39:87297)
+	at E._deliver (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E._deliverQueue (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3333)
+	at E.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3667)
+	at updateVisibleDocuments (/home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/vendor.bundle.js:34:39301)
+	at /home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/vendor.bundle.js:34:39670
+	at up.value (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:669:134647)
+	at E._deliver (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E._deliverQueue (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3333)
+	at E.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3667)
+	at up.value (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:669:81241)
+	at E._deliver (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3562)
+	at Kg.acceptDocumentsAndEditorsDelta (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:538:14547)
+	at Kg.$acceptDocumentsAndEditorsDelta (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:538:12906)
+	at i._doInvokeHandler (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:435:157812)
+	at i._invokeHandler (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:435:157560)
+	at i._receiveRequest (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:435:156342)
+	at i._receiveOneMessage (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:435:155180)
+	at up.value (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:435:153255)
+	at E._deliver (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3562)
+	at ls.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:433:8437)
+	at up.value (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:833:9944)
+	at E._deliver (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3562)
+	at ls.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:433:8437)
+	at MessagePortMain.<anonymous> (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:833:8115)
+	at MessagePortMain.emit (node:events:509:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2934)
+2026-06-09 04:45:35.786 [error] Error: illegal state - object is disposed
+	at i._checkDisposed (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:558:103612)
+	at i.delete (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:558:103025)
+	at DiagnosticRequestor.forgetDocument (/home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/vendor.bundle.js:39:73655)
+	at DiagnosticFeatureProviderImpl.cleanUpDocument (/home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/vendor.bundle.js:39:88126)
+	at up.value (/home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/vendor.bundle.js:39:87297)
+	at E._deliver (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E._deliverQueue (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3333)
+	at E.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3667)
+	at updateVisibleDocuments (/home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/vendor.bundle.js:34:39301)
+	at /home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/vendor.bundle.js:34:39670
+	at up.value (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:669:134647)
+	at E._deliver (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E._deliverQueue (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3333)
+	at E.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3667)
+	at up.value (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:669:81241)
+	at E._deliver (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3562)
+	at Kg.acceptDocumentsAndEditorsDelta (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:538:14547)
+	at Kg.$acceptDocumentsAndEditorsDelta (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:538:12906)
+	at i._doInvokeHandler (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:435:157812)
+	at i._invokeHandler (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:435:157560)
+	at i._receiveRequest (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:435:156342)
+	at i._receiveOneMessage (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:435:155180)
+	at up.value (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:435:153255)
+	at E._deliver (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3562)
+	at ls.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:433:8437)
+	at up.value (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:833:9944)
+	at E._deliver (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3244)
+	at E.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:431:3562)
+	at ls.fire (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:433:8437)
+	at MessagePortMain.<anonymous> (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:833:8115)
+	at MessagePortMain.emit (node:events:509:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2934)
+2026-06-09 05:00:56.588 [info] ExtensionService#_doActivateExtension vscode.html-language-features, startup: false, activationEvent: 'onLanguage:html'
+2026-06-09 05:28:20.647 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'

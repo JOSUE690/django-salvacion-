@@ -1,0 +1,22 @@
+2026-04-08 16:01:26.544 INFO  daemon - JetBrains Daemon v0.6.2317
+PID:         20777
+Socket:      /run/user/1001/jetbrainsd-06c98c78a886364077ab07a136e0980a
+Executable:  /home/alumnos/.local/share/JetBrains/Daemon/bundles/current/jetbrainsd/bin/jetbrainsd
+Bundles dir: /home/alumnos/.local/share/JetBrains/Daemon/bundles
+Logs dir:    /home/alumnos/.local/share/JetBrains/Daemon/logs
+Data dir:    /home/alumnos/.local/share/JetBrains/Daemon/data
+Cache dir:   /home/alumnos/.cache/JetBrains/Daemon
+Working dir: /home/alumnos/.local/share/JetBrains/Daemon/data
+2026-04-08 16:01:26.544 INFO  lock - 'jetbrainsd-5d3e2a5c5beaa4da7da37911c0ab5da5-06c98c78a886364077ab07a136e0980a' UDS was bound
+2026-04-08 16:01:26.544 INFO  daemon - Starting the daemon server at /run/user/1001/jetbrainsd-06c98c78a886364077ab07a136e0980a...
+2026-04-08 16:01:26.546 INFO  Storage - loading snapshot StorageKey(storage=jetbrainsd)
+2026-04-08 16:01:26.745 INFO  tbrains.keychain.KeychainBackend - Using first available keychain backend, linux-libsecret
+2026-04-08 16:01:26.753 INFO  io.ktor.server.Application - Autoreload is disabled because the development mode is off.
+2026-04-08 16:01:26.754 INFO  io.ktor.server.Application - Application started in 0.001 seconds.
+2026-04-08 16:01:26.754 INFO  io.ktor.server.Application - Responding at unix://0.0.0.0:80
+2026-04-08 16:01:26.755 INFO  updates - Updates check skipped: next check not due until 2026-04-09T21:01:26.754873778Z
+2026-04-08 16:01:27.204 INFO  DaemonSystemWsApiServerImpl - Registering URL handler sink for process 20617
+2026-04-08 16:01:27.212 INFO  IntellijApiServerImpl - /intellij/discover IntellijIdeDiscoveryRequest(pid=20617, installDirectory=/snap/intellij-idea-community/737, appMode=monolith)
+2026-04-08 16:01:27.213 INFO  IntellijIdeProcess - Watching process 20617 (mode Monolith, at '/snap/intellij-idea-community/737')
+2026-04-08 16:01:36.620 INFO  DaemonSystemWsApiServerImpl - Unregistering URL handler sink for process 20617
+2026-04-08 16:01:39.819 INFO  ProcessWatcherUtil - Removing process 20617 because it exited

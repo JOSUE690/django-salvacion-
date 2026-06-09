@@ -1,0 +1,17 @@
+2026-06-09 04:33:25.483 [info] Experiment 'pythonSurveyNotificationcf' is active
+2026-06-09 04:33:25.508 [info] Native locator: Refresh started
+2026-06-09 04:33:25.657 [info] Native locator: Refresh started
+2026-06-09 04:33:25.676 [info] VS Code was launched from an activated environment: 'venv', selecting it as the interpreter for workspace.
+2026-06-09 04:33:25.696 [info] > pyenv which python
+2026-06-09 04:33:25.696 [info] cwd: .
+2026-06-09 04:33:25.699 [info] Conda environment manager found at: /work/alumnos/apps/anaconda3/bin/conda
+2026-06-09 04:33:25.699 [info] Using conda: /work/alumnos/apps/anaconda3/bin/conda
+2026-06-09 04:33:25.741 [info] Conda environment manager found at: /home/alumnos/anaconda3/bin/conda
+2026-06-09 04:33:25.741 [info] Conda set to: /work/alumnos/apps/anaconda3/bin/conda
+2026-06-09 04:33:25.754 [info] Active interpreter [/home/alumnos]:  /home/alumnos/venv/bin/python
+2026-06-09 04:33:25.764 [info] Python interpreter path: ./venv/bin/python
+2026-06-09 04:33:25.803 [info] Native locator: Refresh finished in 287 ms
+2026-06-09 04:33:27.007 [info] Send text to terminal:  source /home/alumnos/venv/bin/activate
+2026-06-09 04:33:29.584 [info] Starting Pylance language server.
+2026-06-09 05:28:21.096 [error] Unable to find workspace for given file
+2026-06-09 05:28:24.616 [error] Unable to find workspace for given file

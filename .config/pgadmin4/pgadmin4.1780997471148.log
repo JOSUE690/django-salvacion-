@@ -1,0 +1,86 @@
+pgAdmin Runtime Environment
+--------------------------------------------------------
+Python Path: "/usr/pgadmin4/venv/bin/python3"
+Runtime Config File: "/home/alumnos/.config/pgadmin4/config.json"
+Webapp Path: "/usr/pgadmin4/web/pgAdmin4.py"
+pgAdmin Command: "/usr/pgadmin4/venv/bin/python3 -s /usr/pgadmin4/web/pgAdmin4.py"
+Environment: 
+  - HOME: /home/alumnos
+  - LANG: en_US.UTF-8
+  - LOGNAME: alumnos
+  - PATH: /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin
+  - SHELL: /bin/bash
+  - USER: alumnos
+  - XDG_RUNTIME_DIR: /run/user/1001
+  - GTK_MODULES: gail:atk-bridge
+  - QT_ACCESSIBILITY: 1
+  - QTWEBENGINE_DICTIONARIES_PATH: /usr/share/hunspell-bdic/
+  - XDG_DATA_DIRS: /usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop
+  - DBUS_SESSION_BUS_ADDRESS: unix:path=/run/user/1001/bus
+  - DEBUGINFOD_URLS: https://debuginfod.ubuntu.com 
+  - DESKTOP_SESSION: ubuntu
+  - GDMSESSION: ubuntu
+  - GNOME_DESKTOP_SESSION_ID: this-is-deprecated
+  - GNOME_SHELL_SESSION_MODE: ubuntu
+  - GSM_SKIP_SSH_AGENT_WORKAROUND: true
+  - IM_CONFIG_PHASE: 1
+  - LIBVIRT_DEFAULT_URI: qemu:///system
+  - PWD: /home/alumnos
+  - QT_IM_MODULE: ibus
+  - SESSION_MANAGER: local/administrator-NUC8i7BEH:@/tmp/.ICE-unix/1969,unix/administrator-NUC8i7BEH:/tmp/.ICE-unix/1969
+  - SHLVL: 0
+  - SSH_AUTH_SOCK: /run/user/1001/keyring/ssh
+  - USERNAME: alumnos
+  - XDG_CONFIG_DIRS: /etc/xdg/xdg-ubuntu:/etc/xdg
+  - XDG_CURRENT_DESKTOP: ubuntu:GNOME
+  - XDG_MENU_PREFIX: gnome-
+  - XDG_SESSION_CLASS: user
+  - XDG_SESSION_DESKTOP: ubuntu
+  - XDG_SESSION_TYPE: wayland
+  - XMODIFIERS: @im=ibus
+  - _: /usr/bin/gnome-session
+  - MANAGERPID: 1723
+  - INVOCATION_ID: 75c3a5986f8b4a9f83d49e225a43f29a
+  - JOURNAL_STREAM: 9:18152
+  - SYSTEMD_EXEC_PID: 2019
+  - MEMORY_PRESSURE_WATCH: /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure
+  - MEMORY_PRESSURE_WRITE: c29tZSAyMDAwMDAgMjAwMDAwMAA=
+  - GJS_DEBUG_OUTPUT: stderr
+  - GJS_DEBUG_TOPICS: JS ERROR;JS LOG
+  - CLUTTER_DISABLE_MIPMAPPED_TEXT: 1
+  - GNOME_SETUP_DISPLAY: :1
+  - DISPLAY: :0
+  - XAUTHORITY: /run/user/1001/.mutter-Xwaylandauth.VXWUQ3
+  - WAYLAND_DISPLAY: wayland-0
+  - GIO_LAUNCHED_DESKTOP_FILE: /usr/share/applications/pgadmin4.desktop
+  - GIO_LAUNCHED_DESKTOP_FILE_PID: 8105
+  - CHROME_DESKTOP: pgadmin4.desktop
+  - ELECTRON_ENABLE_SECURITY_WARNINGS: false
+  - FC_FONTATIONS: 1
+  - GDK_BACKEND: wayland
+  - PGADMIN_INT_PORT: 45449
+  - PGADMIN_INT_KEY: 4b3ff7b0-2da4-4ed7-afde-5e9fcd862434
+  - PGADMIN_SERVER_MODE: OFF
+  - PYTHONDONTWRITEBYTECODE: 1
+--------------------------------------------------------
+
+Total spawn time to start the pgAdmin4 server: 0.006 Sec
+NOTE: Configuring authentication for DESKTOP mode.
+pgAdmin 4 - Application Initialisation
+
+======================================
+
+
+2026-06-09 04:31:17,391: WARNING	werkzeug:	Werkzeug appears to be used in a production deployment. Consider switching to a production web server instead.
+
+ * Serving Flask app 'pgadmin'
+ * Debug mode: off
+
+------------------------------------------
+Total time taken to ping pgAdmin4 server: 6.05 Sec
+------------------------------------------
+Total launch time of pgAdmin4: 6.324 Sec
+------------------------------------------
+Application Server URL: http://127.0.0.1:45449/?key=4b3ff7b0-2da4-4ed7-afde-5e9fcd862434
+2026-06-09 04:31:19,286: WARNING	pgadmin:	There are no saved passwords
+

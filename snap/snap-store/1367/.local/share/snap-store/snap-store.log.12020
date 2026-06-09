@@ -1,0 +1,22 @@
+2026-06-09 04:50:49.322731 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#afa52(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 38542, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:50:49.322887 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#ff94b(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 38542, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:50:49.322931 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#f6400(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 38542, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:50:49.322970 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#87a8f(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 38542, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:50:49.323008 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#a014b(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 38542, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:50:49.323055 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#67808(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 38542, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:50:49.323093 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#e128b(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 38542, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:50:49.323131 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#4fd30(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 38542, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:50:49.323180 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#4bb77(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 38542, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:50:49.323220 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#49eae(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 38542, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:50:49.462346 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#30cef(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 38550, details: null, rawResponse: null, trailers: {})

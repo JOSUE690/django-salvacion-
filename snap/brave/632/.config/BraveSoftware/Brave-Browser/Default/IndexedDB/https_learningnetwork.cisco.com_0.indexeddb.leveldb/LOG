@@ -1,0 +1,6 @@
+2026/06/05-03:52:18.262 d01 Creating DB /home/alumnos/snap/brave/632/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_learningnetwork.cisco.com_0.indexeddb.leveldb since it was missing.
+2026/06/05-03:52:18.264 d01 Reusing MANIFEST /home/alumnos/snap/brave/632/.config/BraveSoftware/Brave-Browser/Default/IndexedDB/https_learningnetwork.cisco.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/06/05-03:52:20.468 d04 Level-0 table #5: started
+2026/06/05-03:52:20.470 d04 Level-0 table #5: 65152 bytes OK
+2026/06/05-03:52:20.471 d04 Delete type=0 #3
+2026/06/05-03:52:20.472 d01 Manual compaction at level-0 from '\x00\x0b\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x0c\x00\x00\x00' @ 0 : 0; will stop at (end)

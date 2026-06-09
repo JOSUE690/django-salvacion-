@@ -1,0 +1,129 @@
+2026-06-09 04:33:26.737 [info] Python-envs extension version: 1.30.0
+2026-06-09 04:33:26.737 [info] 
+=== Python Envs Configuration Levels ===
+2026-06-09 04:33:26.737 [info] {
+  "section": "Python Envs Configuration Levels",
+  "defaultEnvManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:venv"
+  },
+  "defaultPackageManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:pip"
+  }
+}
+2026-06-09 04:33:26.737 [info] [pet] Starting Python Locator /home/alumnos/.vscode/extensions/ms-python.vscode-python-envs-1.30.0-linux-x64/python-env-tools/bin/pet server
+2026-06-09 04:33:26.737 [info] Registering pyenv manager (environments will be discovered lazily)
+2026-06-09 04:33:26.737 [info] Registering pipenv manager (environments will be discovered lazily)
+2026-06-09 04:33:26.737 [info] Registering poetry manager (environments will be discovered lazily)
+2026-06-09 04:33:26.738 [info] Using conda from PATH: /home/alumnos/anaconda3/bin/conda
+2026-06-09 04:33:26.744 [info] Conda Sourcing Status:
+├─ Conda Path: /home/alumnos/anaconda3/bin/conda
+├─ Conda Folder: /home/alumnos/anaconda3
+├─ Active on Launch: true
+└─ No Shell-specific Sourcing Scripts Found
+2026-06-09 04:33:26.757 [info] [interpreterSelection] Applying initial environment selection for 1 workspace folder(s)
+2026-06-09 04:33:26.761 [info] [pet] configure: Sending configuration update: {"workspaceDirectories":["/home/alumnos"],"environmentDirectories":["/home/alumnos/.venv","/home/alumnos/*/.venv"],"pipenvExecutable":"pipenv","poetryExecutable":"poetry","cacheDirectory":"/home/alumnos/.config/Code/User/globalStorage/ms-python.vscode-python-envs/pythonLocator"}
+2026-06-09 04:33:26.762 [info] [pet] configure: Sending configuration update: {"workspaceDirectories":["/home/alumnos"],"environmentDirectories":["/home/alumnos/.venv","/home/alumnos/*/.venv"],"pipenvExecutable":"pipenv","poetryExecutable":"poetry","cacheDirectory":"/home/alumnos/.config/Code/User/globalStorage/ms-python.vscode-python-envs/pythonLocator"}
+2026-06-09 04:33:26.765 [error] [pet] [2m   0.080805933s[0m [33m WARN[0m [2mpet_python_utils::cache[0m[2m:[0m Cache directory has already been set to "/home/alumnos/.config/Code/User/globalStorage/ms-python.vscode-python-envs/pythonLocator". Cannot change it now.
+
+2026-06-09 04:33:26.862 [info] Discovered env: /home/alumnos/venv/bin/python
+2026-06-09 04:33:26.885 [error] [pet] [2m   0.200701781s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/work/alumnos/apps/anaconda3", trying slower approach
+
+2026-06-09 04:33:26.908 [error] [pet] [2m   0.223739064s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/home/alumnos/anaconda3", trying slower approach
+
+2026-06-09 04:33:26.923 [error] [pet] [2m   0.229347569s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Conda in "/work/alumnos/apps/anaconda3", trying slower approach
+
+2026-06-09 04:33:26.936 [error] [pet] [2m   0.249496611s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Conda in "/home/alumnos/anaconda3", trying slower approach
+
+2026-06-09 04:33:26.942 [info] Resolved Python Environment /home/alumnos/venv/bin/python
+2026-06-09 04:33:26.950 [error] [pet] [2m   0.263569896s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/home/alumnos/anaconda3", trying slower approach
+
+2026-06-09 04:33:26.950 [info] Discovered manager: (Conda) /work/alumnos/apps/anaconda3/bin/conda
+2026-06-09 04:33:26.951 [info] Discovered env: /work/alumnos/apps/anaconda3/bin/python
+2026-06-09 04:33:26.951 [info] Discovered env: /usr/bin/python3
+2026-06-09 04:33:26.957 [info] [interpreterSelection] alumnos: venv (3.13.9) (source: autoDiscovery)
+2026-06-09 04:33:26.957 [info] [interpreterSelection] Workspace env resolved, deferring global scope to background
+2026-06-09 04:33:26.965 [info] Discovered manager: (Conda) /home/alumnos/anaconda3/bin/conda
+2026-06-09 04:33:26.966 [info] Python API: Changed environment from undefined to venv (3.13.9) for: /home/alumnos
+2026-06-09 04:33:26.966 [info] Internal: Changed environment from undefined to venv (3.13.9) for: /home/alumnos
+2026-06-09 04:33:26.977 [info] Discovered env: /home/alumnos/anaconda3/bin/python
+2026-06-09 04:33:26.987 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":144,"breakdown":{"GlobalVirtualEnvs":57,"Locators":132,"Path":142,"Workspaces":143},"locators":{"Conda":131,"Homebrew":0,"LinuxGlobal":115,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-06-09 04:33:26.988 [info] Resolved Python Environment /home/alumnos/venv/bin/python
+2026-06-09 04:33:26.991 [info] Resolved Python Environment /home/alumnos/venv/bin/python
+2026-06-09 04:33:27.003 [info] Found venv environment: venv (3.13.9)
+2026-06-09 04:33:27.005 [info] Discovered env: /home/alumnos/venv/bin/python
+2026-06-09 04:33:27.007 [info] Terminal is activated: /home/alumnos/venv/bin/python
+2026-06-09 04:33:27.033 [info] Python API: Changed environment from venv (3.13.9) to venv (3.13.9) for: /home/alumnos
+2026-06-09 04:33:27.033 [info] Internal: Changed environment from venv (3.13.9) to venv (3.13.9) for: /home/alumnos
+2026-06-09 04:33:27.033 [error] [pet] [2m   0.341382890s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/work/alumnos/apps/anaconda3", trying slower approach
+
+2026-06-09 04:33:27.046 [info] Resolved Python Environment /home/alumnos/venv/bin/python
+2026-06-09 04:33:27.049 [error] [pet] [2m   0.362649454s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Conda in "/work/alumnos/apps/anaconda3", trying slower approach
+
+2026-06-09 04:33:27.054 [error] [pet] [2m   0.365686869s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/home/alumnos/anaconda3", trying slower approach
+
+2026-06-09 04:33:27.066 [error] [pet] [2m   0.378838426s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Conda in "/home/alumnos/anaconda3", trying slower approach
+
+2026-06-09 04:33:27.078 [info] Resolved Python Environment /home/alumnos/venv/bin/python
+2026-06-09 04:33:27.082 [info] Discovered manager: (Conda) /work/alumnos/apps/anaconda3/bin/conda
+2026-06-09 04:33:27.082 [info] Discovered env: /work/alumnos/apps/anaconda3/bin/python
+2026-06-09 04:33:27.086 [info] Discovered manager: (Conda) /home/alumnos/anaconda3/bin/conda
+2026-06-09 04:33:27.086 [info] Discovered env: /home/alumnos/anaconda3/bin/python
+2026-06-09 04:33:27.095 [error] [pet] [2m   0.409990585s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/home/alumnos/anaconda3", trying slower approach
+
+2026-06-09 04:33:27.096 [info] Discovered env: /usr/bin/python3
+2026-06-09 04:33:27.120 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":124,"breakdown":{"GlobalVirtualEnvs":19,"Locators":105,"Path":124,"Workspaces":113},"locators":{"Conda":99,"Homebrew":0,"LinuxGlobal":87,"PipEnv":0,"Pixi":0,"Poetry":1,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-06-09 04:33:27.121 [info] [interpreterSelection] global: Python 3.12.3 (source: autoDiscovery)
+2026-06-09 04:33:27.122 [info] Python API: Changed environment from venv (3.13.9) to venv (3.13.9) for: /home/alumnos
+2026-06-09 04:33:27.122 [info] Internal: Changed environment from venv (3.13.9) to venv (3.13.9) for: /home/alumnos
+2026-06-09 04:33:27.122 [info] Python API: Changed environment from undefined to Python 3.12.3 for: global
+2026-06-09 04:33:27.122 [info] Internal: Changed environment from undefined to Python 3.12.3 for: global
+2026-06-09 04:33:27.124 [info] Refreshing pyenv environments
+2026-06-09 04:33:27.141 [info] Pipenv not found via settings, cache, or PATH
+2026-06-09 04:33:27.142 [info] Refreshing pipenv environments
+2026-06-09 04:33:27.143 [info] Pipenv not found via settings, cache, or PATH
+2026-06-09 04:33:27.143 [info] Found 0 pipenv environments
+2026-06-09 04:33:27.145 [info] Pipenv not found via settings, cache, or PATH
+2026-06-09 04:33:27.150 [info] Refreshing poetry environments
+2026-06-09 04:33:27.152 [info] Poetry executable not found
+2026-06-09 04:33:27.155 [info] Refreshing conda environments (hardRefresh=false)
+2026-06-09 04:33:27.157 [info] Using conda from cache: /home/alumnos/anaconda3/bin/conda
+2026-06-09 04:33:27.157 [info] === Conda Shell Activation Map Generation ===
+Environment Configuration:
+    - Identifier: "base"
+    - Prefix: "/work/alumnos/apps/anaconda3"
+    - Name: "base"
+
+✓ Conda already active on launch, using default activation commands
+==========================================
+2026-06-09 04:33:27.157 [info] === Conda Shell Activation Map Generation ===
+Environment Configuration:
+    - Identifier: "base"
+    - Prefix: "/home/alumnos/anaconda3"
+    - Name: "base"
+
+✓ Conda already active on launch, using default activation commands
+==========================================
+2026-06-09 04:33:27.157 [info] Found base environment: /work/alumnos/apps/anaconda3
+2026-06-09 04:33:27.157 [info] Found base environment: /home/alumnos/anaconda3
+2026-06-09 04:33:27.174 [info] Environment discovery complete: 4 environments found (Global: 1, venv: 1, Conda: 2)
+2026-06-09 04:37:46.337 [info] Running: uv --version
+2026-06-09 04:37:46.344 [info] Running: /home/alumnos/venv/bin/python -m pip list
+2026-06-09 04:37:46.508 [info] python: Package         Version
+
+2026-06-09 04:37:46.508 [info] python: --------------- -------
+asgiref         3.11.1
+
+2026-06-09 04:37:46.508 [info] python: Django          6.0.6
+
+2026-06-09 04:37:46.508 [info] python: pip             25.2
+
+2026-06-09 04:37:46.508 [info] python: psycopg2-binary 2.9.12
+
+2026-06-09 04:37:46.508 [info] python: sqlparse        0.5.5
+

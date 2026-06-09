@@ -1,0 +1,5 @@
+2026-04-08 15:41:33 INFO logger.py:126 Log level: INFO
+2026-04-08 15:41:33 INFO main.py:265 GNS3 GUI version 2.2.57
+2026-04-08 15:41:33 INFO main.py:266 Copyright (c) 2007-2026 GNS3 Technologies Inc.
+2026-04-08 15:41:33 INFO main.py:267 Application started with /usr/bin/gns3
+2026-04-08 15:41:33 INFO controller.py:440 Listening for controller notifications on 'ws://localhost:3080/v2/notifications/ws'

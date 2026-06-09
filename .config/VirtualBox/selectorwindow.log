@@ -1,0 +1,21 @@
+00:00:00.399358 VirtualBox GUI VM Selector Window 7.0.16_Ubuntu r162802 linux.amd64 (Mar 11 2026 17:38:49) release log
+00:00:00.399360 Log opened 2026-04-10T17:00:13.348958000Z
+00:00:00.399360 Build Type: release
+00:00:00.399364 OS Product: Linux
+00:00:00.399365 OS Release: 6.17.0-20-generic
+00:00:00.399366 OS Version: #20~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Mar 19 01:28:37 UTC 2
+00:00:00.399389 DMI Product Name: NUC8i7BEH
+00:00:00.399396 DMI Product Version: J72992-306
+00:00:00.399403 Firmware type: UEFI
+00:00:00.399892 Secure Boot: Disabled
+00:00:00.399932 Host RAM: 31953MB (31.2GB) total, 28712MB (28.0GB) available
+00:00:00.399935 Executable: /usr/lib/virtualbox/VirtualBox
+00:00:00.399935 Process ID: 7932
+00:00:00.399936 Package type: LINUX_64BITS_GENERIC (OSE)
+00:00:00.399963 Qt version: 5.15.13
+00:00:00.400543 GUI: UIMediumEnumerator: Initial medium-enumeration finished!
+00:00:00.407152 GUI: UIMediumEnumerator: Medium-enumeration started...
+00:00:00.407173 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:00.845632 GUI: UIDesktopWidgetWatchdog::sltHandleHostScreenAvailableGeometryCalculated: Screen 0 work area is actually resized to: 66x32 x 1374x868
+00:00:04.708804 GUI: UICommon: Handling aboutToQuit request..
+00:00:05.735882 GUI: UICommon: aboutToQuit request handled!

@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Mendeley
+Exec=/opt/mendeley/mendeley-reference-manager-2.144.0-x86_64.AppImage --no-sandbox
+Icon=/opt/mendeley/mendeley.png
+Type=Application
+Categories=Office;Education;

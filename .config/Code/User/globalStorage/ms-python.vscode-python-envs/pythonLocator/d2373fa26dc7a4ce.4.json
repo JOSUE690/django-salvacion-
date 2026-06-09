@@ -1,0 +1,39 @@
+{
+  "environment": {
+    "executable": "/home/alumnos/venv/bin/python",
+    "prefix": "/home/alumnos/venv",
+    "version": "3.13.9.final.0",
+    "is64Bit": true,
+    "symlinks": [
+      "/home/alumnos/venv/bin/python",
+      "/home/alumnos/venv/bin/python3",
+      "/home/alumnos/venv/bin/python3.13"
+    ]
+  },
+  "symlinks": [
+    [
+      "/home/alumnos/venv/bin/python",
+      {
+        "secs_since_epoch": 1775507033,
+        "nanos_since_epoch": 518706119
+      },
+      null
+    ],
+    [
+      "/home/alumnos/venv/bin/python3",
+      {
+        "secs_since_epoch": 1775507033,
+        "nanos_since_epoch": 518706119
+      },
+      null
+    ],
+    [
+      "/home/alumnos/venv/bin/python3.13",
+      {
+        "secs_since_epoch": 1775507033,
+        "nanos_since_epoch": 518706119
+      },
+      null
+    ]
+  ]
+}

@@ -1,0 +1,17 @@
+2026-06-09 04:33:25.544 [info] Starting Python Locator /home/alumnos/.vscode/extensions/ms-python.python-2026.4.0-linux-x64/python-env-tools/bin/pet server
+2026-06-09 04:33:25.588 [info] Discovered env: /home/alumnos/venv/bin/python
+2026-06-09 04:33:25.673 [error] [2m   0.113823529s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/work/alumnos/apps/anaconda3", trying slower approach
+[2m   0.118444926s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/home/alumnos/anaconda3", trying slower approach
+[2m   0.124890273s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Conda in "/home/alumnos/anaconda3", trying slower approach
+[2m   0.126838672s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Conda in "/work/alumnos/apps/anaconda3", trying slower approach
+[2m   0.171449326s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/home/alumnos/anaconda3", trying slower approach
+
+2026-06-09 04:33:25.697 [info] Discovered manager: (Conda) /work/alumnos/apps/anaconda3/bin/conda
+2026-06-09 04:33:25.704 [info] Discovered env: /work/alumnos/apps/anaconda3/bin/python
+2026-06-09 04:33:25.740 [info] Discovered manager: (Conda) /home/alumnos/anaconda3/bin/conda
+2026-06-09 04:33:25.751 [info] Discovered env: /home/alumnos/anaconda3/bin/python
+2026-06-09 04:33:25.760 [info] Discovered env: /usr/bin/python3
+2026-06-09 04:33:25.762 [info] Resolved Python Environment /home/alumnos/venv/bin/python
+2026-06-09 04:33:25.770 [info] Resolved Python Environment /home/alumnos/venv/bin/python
+2026-06-09 04:33:25.793 [info] Refresh completed in 254ms
+2026-06-09 05:28:21.091 [info] Resolved Python Environment /home/alumnos/venv/bin/python

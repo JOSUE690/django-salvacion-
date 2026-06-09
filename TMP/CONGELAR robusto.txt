@@ -1,0 +1,31 @@
+CONGELAR robusto
+sudo nano /usr/local/bin/congelar
+
+#!/bin/bash
+
+history -c
+cat /dev/null > ~/.bash_history
+
+echo 'overlayroot_cfgdisk="disabled"' > /etc/overlayroot.conf
+echo 'overlayroot="tmpfs:swap=1,recurse=0"' >> /etc/overlayroot.conf
+
+update-initramfs -u
+
+echo "Sistema congelado. Reiniciando..."
+reboot
+
+Guardar: 
+CRTL+O
+Enter
+CRTL+x
+
+permisos:
+sudo chmod +x /usr/local/bin/congelar
+
+
+Prueba de estado: 
+cat /etc/overlayroot.conf
+
+Si está congelado debe mostrar:
+overlayroot_cfgdisk="disabled"
+overlayroot="tmpfs:swap=1,recurse=0" 

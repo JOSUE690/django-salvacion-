@@ -1,0 +1,22 @@
+2026-06-09 04:19:17.828 [info] Extension host with pid 7239 started
+2026-06-09 04:19:17.828 [info] Skipping acquiring lock for /home/alumnos/.config/Code/User/workspaceStorage/e7d6c5ba947322e169af782d26704771.
+2026-06-09 04:19:17.951 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-06-09 04:19:17.977 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-06-09 04:19:18.050 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2026-06-09 04:19:18.053 [info] ExtensionService#_doActivateExtension vscode.npm, startup: true, activationEvent: 'workspaceContains:package.json'
+2026-06-09 04:19:18.110 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-06-09 04:19:18.155 [info] Eager extensions activated
+2026-06-09 04:19:18.157 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-06-09 04:19:18.159 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-06-09 04:19:20.483 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2026-06-09 04:19:24.760 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-06-09 04:19:24.767 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-06-09 04:19:24.780 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2026-06-09 04:33:24.645 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'workspaceContains:manage.py'
+2026-06-09 04:33:25.932 [info] ExtensionService#_doActivateExtension ms-python.vscode-pylance, startup: false, activationEvent: 'api', root cause: ms-python.python
+2026-06-09 04:33:26.583 [info] ExtensionService#_doActivateExtension ms-python.vscode-python-envs, startup: false, activationEvent: 'api', root cause: ms-python.vscode-pylance
+2026-06-09 04:33:28.334 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-06-09 04:33:29.792 [warning] DiagnosticCollection with name 'Pylance' does already exist.
+2026-06-09 04:33:32.198 [warning] DiagnosticCollection with name 'Pylance' does already exist.
+2026-06-09 05:36:45.260 [warning] [Decorations] CAPPING events from decorations provider vscode.git 10000
+2026-06-09 05:36:46.267 [warning] [Decorations] CAPPING events from decorations provider vscode.git 10000

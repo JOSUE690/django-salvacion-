@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="snap-store_snap-store.desktop" score="1" last-seen="1780998666"/>
+    <application id="org.gnome.Nautilus.desktop" score="1" last-seen="1781000444"/>
+    <application id="firefox_firefox.desktop" score="323" last-seen="1781000891"/>
+    <application id="org.gnome.Terminal.desktop" score="54" last-seen="1781000538"/>
+    <application id="xdg-desktop-portal-gnome.desktop" score="0" last-seen="1780649630"/>
+    <application id="snapd-desktop-integration_snapd-desktop-integration.desktop" score="1" last-seen="1780649697"/>
+    <application id="brave_brave.desktop" score="650" last-seen="1780998471"/>
+    <application id="org.wireshark.Wireshark.desktop" score="11" last-seen="1780649727"/>
+    <application id="pgadmin4.desktop" score="7" last-seen="1781000496"/>
+    <application id="code_code.desktop" score="163" last-seen="1781001113"/>
+  </context>
+</application-state>

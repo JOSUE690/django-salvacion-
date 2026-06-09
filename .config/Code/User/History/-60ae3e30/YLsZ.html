@@ -1,0 +1,12 @@
+<h1>Lista de Estudiantes</h1>
+<ul>
+    {% for e in estudiantes %}
+        <li>{{ e.nombre }} {{ e.apellido }} - Promedio: {{ e.promedio }}</li>
+    {% endfor %}
+</ul>
+
+<hr>
+<h3>Estadísticas:</h3>
+<p>Promedio General: {{ estadisticas.promedio_general }}</p>
+<p>Nota Máxima: {{ estadisticas.nota_maxima }}</p>
+<p>Nota Mínima: {{ estadisticas.nota_minima }}</p>

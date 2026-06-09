@@ -1,0 +1,170 @@
+2026-06-09 04:33:26.210 [info] Python-envs extension version: 1.30.0
+2026-06-09 04:33:26.210 [info] 
+=== Python Envs Configuration Levels ===
+2026-06-09 04:33:26.210 [info] {
+  "section": "Python Envs Configuration Levels",
+  "defaultEnvManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:venv"
+  },
+  "defaultPackageManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:pip"
+  }
+}
+2026-06-09 04:33:26.210 [info] [pet] Starting Python Locator /home/alumnos/.vscode/extensions/ms-python.vscode-python-envs-1.30.0-linux-x64/python-env-tools/bin/pet server
+2026-06-09 04:33:26.210 [info] Registering pyenv manager (environments will be discovered lazily)
+2026-06-09 04:33:26.210 [info] Registering pipenv manager (environments will be discovered lazily)
+2026-06-09 04:33:26.210 [info] Registering poetry manager (environments will be discovered lazily)
+2026-06-09 04:33:26.233 [info] Using conda from PATH: /home/alumnos/anaconda3/bin/conda
+2026-06-09 04:33:26.239 [info] Conda Sourcing Status:
+├─ Conda Path: /home/alumnos/anaconda3/bin/conda
+├─ Conda Folder: /home/alumnos/anaconda3
+├─ Active on Launch: true
+└─ No Shell-specific Sourcing Scripts Found
+2026-06-09 04:33:26.248 [info] [interpreterSelection] Applying initial environment selection for 1 workspace folder(s)
+2026-06-09 04:33:26.254 [info] [pet] configure: Sending configuration update: {"workspaceDirectories":["/home/alumnos/mi_biblioteca"],"environmentDirectories":["/home/alumnos/mi_biblioteca/.venv","/home/alumnos/mi_biblioteca/*/.venv"],"pipenvExecutable":"pipenv","poetryExecutable":"poetry","cacheDirectory":"/home/alumnos/.config/Code/User/globalStorage/ms-python.vscode-python-envs/pythonLocator"}
+2026-06-09 04:33:26.348 [error] [pet] [2m   0.249352694s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/work/alumnos/apps/anaconda3", trying slower approach
+
+2026-06-09 04:33:26.357 [info] Discovered env: /home/alumnos/venv/bin/python
+2026-06-09 04:33:26.363 [error] [pet] [2m   0.273568544s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Conda in "/work/alumnos/apps/anaconda3", trying slower approach
+
+2026-06-09 04:33:26.379 [info] Discovered manager: (Conda) /work/alumnos/apps/anaconda3/bin/conda
+2026-06-09 04:33:26.379 [info] Discovered env: /work/alumnos/apps/anaconda3/bin/python
+2026-06-09 04:33:26.388 [error] [pet] [2m   0.299332743s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/home/alumnos/anaconda3", trying slower approach
+
+2026-06-09 04:33:26.395 [error] [pet] [2m   0.305546747s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Conda in "/home/alumnos/anaconda3", trying slower approach
+
+2026-06-09 04:33:26.399 [info] Discovered env: /usr/bin/python3
+2026-06-09 04:33:26.406 [info] Discovered manager: (Conda) /home/alumnos/anaconda3/bin/conda
+2026-06-09 04:33:26.407 [info] Discovered env: /home/alumnos/anaconda3/bin/python
+2026-06-09 04:33:26.488 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":206,"breakdown":{"GlobalVirtualEnvs":75,"Locators":135,"Path":205,"Workspaces":10},"locators":{"Conda":131,"Homebrew":0,"LinuxGlobal":118,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-06-09 04:33:26.489 [info] Found venv environment: venv (3.13.9)
+2026-06-09 04:33:26.491 [info] [SYS_SET] scope=/home/alumnos/mi_biblioteca, project=/home/alumnos/mi_biblioteca, normalizedKey=/home/alumnos/mi_biblioteca, env=Python 3.12.3-60zy9rxy9l8
+2026-06-09 04:33:26.495 [info] [interpreterSelection] mi_biblioteca: Python 3.12.3 (source: autoDiscovery)
+2026-06-09 04:33:26.495 [info] [interpreterSelection] Workspace env resolved, deferring global scope to background
+2026-06-09 04:33:26.509 [info] Python API: Changed environment from undefined to Python 3.12.3 for: /home/alumnos/mi_biblioteca
+2026-06-09 04:33:26.509 [info] Internal: Changed environment from undefined to Python 3.12.3 for: /home/alumnos/mi_biblioteca
+2026-06-09 04:33:26.510 [info] [interpreterSelection] global: Python 3.12.3 (source: autoDiscovery)
+2026-06-09 04:33:26.510 [info] Python API: Changed environment from undefined to Python 3.12.3 for: global
+2026-06-09 04:33:26.510 [info] Internal: Changed environment from undefined to Python 3.12.3 for: global
+2026-06-09 04:33:26.513 [info] Refreshing pyenv environments
+2026-06-09 04:33:26.520 [info] Pipenv not found via settings, cache, or PATH
+2026-06-09 04:33:26.520 [info] Refreshing pipenv environments
+2026-06-09 04:33:26.522 [info] Pipenv not found via settings, cache, or PATH
+2026-06-09 04:33:26.522 [info] Found 0 pipenv environments
+2026-06-09 04:33:26.523 [info] Pipenv not found via settings, cache, or PATH
+2026-06-09 04:33:26.527 [info] Refreshing poetry environments
+2026-06-09 04:33:26.529 [info] Poetry executable not found
+2026-06-09 04:33:26.532 [info] Refreshing conda environments (hardRefresh=false)
+2026-06-09 04:33:26.534 [info] Using conda from cache: /home/alumnos/anaconda3/bin/conda
+2026-06-09 04:33:26.535 [info] === Conda Shell Activation Map Generation ===
+Environment Configuration:
+    - Identifier: "base"
+    - Prefix: "/work/alumnos/apps/anaconda3"
+    - Name: "base"
+
+✓ Conda already active on launch, using default activation commands
+==========================================
+2026-06-09 04:33:26.535 [info] === Conda Shell Activation Map Generation ===
+Environment Configuration:
+    - Identifier: "base"
+    - Prefix: "/home/alumnos/anaconda3"
+    - Name: "base"
+
+✓ Conda already active on launch, using default activation commands
+==========================================
+2026-06-09 04:33:26.535 [info] Found base environment: /work/alumnos/apps/anaconda3
+2026-06-09 04:33:26.535 [info] Found base environment: /home/alumnos/anaconda3
+2026-06-09 04:33:26.552 [info] Environment discovery complete: 4 environments found (Global: 1, venv: 1, Conda: 2)
+2026-06-09 04:45:31.934 [info] Python-envs extension version: 1.30.0
+2026-06-09 04:45:31.934 [info] 
+=== Python Envs Configuration Levels ===
+2026-06-09 04:45:31.934 [info] {
+  "section": "Python Envs Configuration Levels",
+  "defaultEnvManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:venv"
+  },
+  "defaultPackageManager": {
+    "workspaceFolderValue": "undefined",
+    "workspaceValue": "undefined",
+    "globalValue": "undefined",
+    "defaultValue": "ms-python.python:pip"
+  }
+}
+2026-06-09 04:45:31.934 [info] [pet] Starting Python Locator /home/alumnos/.vscode/extensions/ms-python.vscode-python-envs-1.30.0-linux-x64/python-env-tools/bin/pet server
+2026-06-09 04:45:31.934 [info] Registering pyenv manager (environments will be discovered lazily)
+2026-06-09 04:45:31.934 [info] Registering pipenv manager (environments will be discovered lazily)
+2026-06-09 04:45:31.934 [info] Registering poetry manager (environments will be discovered lazily)
+2026-06-09 04:45:32.353 [info] Using conda from PATH: /home/alumnos/anaconda3/bin/conda
+2026-06-09 04:45:32.355 [info] Conda Sourcing Status:
+├─ Conda Path: /home/alumnos/anaconda3/bin/conda
+├─ Conda Folder: /home/alumnos/anaconda3
+├─ Active on Launch: true
+└─ No Shell-specific Sourcing Scripts Found
+2026-06-09 04:45:32.360 [info] [interpreterSelection] Applying initial environment selection for 2 workspace folder(s)
+2026-06-09 04:45:32.365 [info] [pet] configure: Sending configuration update: {"workspaceDirectories":["/home/alumnos/mi_biblioteca","/home/alumnos/estudiantes"],"environmentDirectories":["/home/alumnos/mi_biblioteca/.venv","/home/alumnos/mi_biblioteca/*/.venv","/home/alumnos/estudiantes/.venv","/home/alumnos/estudiantes/*/.venv"],"pipenvExecutable":"pipenv","poetryExecutable":"poetry","cacheDirectory":"/home/alumnos/.config/Code/User/globalStorage/ms-python.vscode-python-envs/pythonLocator"}
+2026-06-09 04:45:32.390 [error] [pet] [2m   0.554869074s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/work/alumnos/apps/anaconda3", trying slower approach
+
+2026-06-09 04:45:32.395 [info] Discovered env: /home/alumnos/venv/bin/python
+2026-06-09 04:45:32.398 [error] [pet] [2m   0.563956493s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Conda in "/work/alumnos/apps/anaconda3", trying slower approach
+
+2026-06-09 04:45:32.410 [info] Discovered manager: (Conda) /work/alumnos/apps/anaconda3/bin/conda
+2026-06-09 04:45:32.410 [info] Discovered env: /work/alumnos/apps/anaconda3/bin/python
+2026-06-09 04:45:32.414 [error] [pet] [2m   0.579402841s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Python in "/home/alumnos/anaconda3", trying slower approach
+
+2026-06-09 04:45:32.415 [error] [pet] [2m   0.580547000s[0m [33m WARN[0m [2mpet_conda::package[0m[2m:[0m Unable to find conda package Conda in "/home/alumnos/anaconda3", trying slower approach
+
+2026-06-09 04:45:32.417 [info] Discovered env: /usr/bin/python3
+2026-06-09 04:45:32.419 [info] Discovered manager: (Conda) /home/alumnos/anaconda3/bin/conda
+2026-06-09 04:45:32.419 [info] Discovered env: /home/alumnos/anaconda3/bin/python
+2026-06-09 04:45:32.433 [info] [pet] Telemetry:  {"event":"RefreshPerformance","data":{"refreshPerformance":{"total":59,"breakdown":{"GlobalVirtualEnvs":27,"Locators":48,"Path":58,"Workspaces":2},"locators":{"Conda":48,"Homebrew":0,"LinuxGlobal":46,"PipEnv":0,"Pixi":0,"Poetry":0,"PyEnv":0,"Uv":0,"Venv":0,"VirtualEnv":0,"VirtualEnvWrapper":0}}}}
+2026-06-09 04:45:32.433 [info] Found venv environment: venv (3.13.9)
+2026-06-09 04:45:32.435 [info] [SYS_SET] scope=/home/alumnos/mi_biblioteca, project=/home/alumnos/mi_biblioteca, normalizedKey=/home/alumnos/mi_biblioteca, env=Python 3.12.3-g4xet97vun8
+2026-06-09 04:45:32.439 [info] [interpreterSelection] mi_biblioteca: Python 3.12.3 (source: autoDiscovery)
+2026-06-09 04:45:32.439 [info] [SYS_SET] scope=/home/alumnos/estudiantes, project=/home/alumnos/estudiantes, normalizedKey=/home/alumnos/estudiantes, env=Python 3.12.3-g4xet97vun8
+2026-06-09 04:45:32.441 [info] Python API: Changed environment from undefined to Python 3.12.3 for: /home/alumnos/mi_biblioteca
+2026-06-09 04:45:32.441 [info] Internal: Changed environment from undefined to Python 3.12.3 for: /home/alumnos/mi_biblioteca
+2026-06-09 04:45:32.443 [info] [interpreterSelection] estudiantes: Python 3.12.3 (source: autoDiscovery)
+2026-06-09 04:45:32.443 [info] [interpreterSelection] Workspace env resolved, deferring global scope to background
+2026-06-09 04:45:32.464 [info] Python API: Changed environment from undefined to Python 3.12.3 for: /home/alumnos/estudiantes
+2026-06-09 04:45:32.464 [info] Internal: Changed environment from undefined to Python 3.12.3 for: /home/alumnos/estudiantes
+2026-06-09 04:45:32.465 [info] [interpreterSelection] global: Python 3.12.3 (source: autoDiscovery)
+2026-06-09 04:45:32.466 [info] Python API: Changed environment from undefined to Python 3.12.3 for: global
+2026-06-09 04:45:32.466 [info] Internal: Changed environment from undefined to Python 3.12.3 for: global
+2026-06-09 04:45:32.467 [info] Refreshing pyenv environments
+2026-06-09 04:45:32.472 [info] Pipenv not found via settings, cache, or PATH
+2026-06-09 04:45:32.473 [info] Refreshing pipenv environments
+2026-06-09 04:45:32.474 [info] Pipenv not found via settings, cache, or PATH
+2026-06-09 04:45:32.474 [info] Found 0 pipenv environments
+2026-06-09 04:45:32.476 [info] Pipenv not found via settings, cache, or PATH
+2026-06-09 04:45:32.480 [info] Refreshing poetry environments
+2026-06-09 04:45:32.482 [info] Poetry executable not found
+2026-06-09 04:45:32.485 [info] Refreshing conda environments (hardRefresh=false)
+2026-06-09 04:45:32.487 [info] Using conda from cache: /home/alumnos/anaconda3/bin/conda
+2026-06-09 04:45:32.489 [info] === Conda Shell Activation Map Generation ===
+Environment Configuration:
+    - Identifier: "base"
+    - Prefix: "/work/alumnos/apps/anaconda3"
+    - Name: "base"
+
+✓ Conda already active on launch, using default activation commands
+==========================================
+2026-06-09 04:45:32.489 [info] === Conda Shell Activation Map Generation ===
+Environment Configuration:
+    - Identifier: "base"
+    - Prefix: "/home/alumnos/anaconda3"
+    - Name: "base"
+
+✓ Conda already active on launch, using default activation commands
+==========================================
+2026-06-09 04:45:32.489 [info] Found base environment: /work/alumnos/apps/anaconda3
+2026-06-09 04:45:32.489 [info] Found base environment: /home/alumnos/anaconda3
+2026-06-09 04:45:32.500 [info] Environment discovery complete: 4 environments found (Global: 1, venv: 1, Conda: 2)

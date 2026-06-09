@@ -1,0 +1,15 @@
+[2026-04-09 15:37:59.571] [info]  Loaded CA certificates: 144 root certs, 441 system certs
+[2026-04-09 15:38:00.055] [info]  Creating directory /home/alumnos/.config/Mendeley Reference Manager/usersettings
+[2026-04-09 15:38:00.056] [info]  Creating directory /home/alumnos/.config/Mendeley Reference Manager/userfiles
+[2026-04-09 15:38:00.300] [info]  Creating directory /home/alumnos/.config/Mendeley Reference Manager/appSettings
+[2026-04-09 15:52:36.469] [info]  Loaded CA certificates: 144 root certs, 441 system certs
+[2026-04-09 15:52:40.164] [error] [sign-in] Error: ERR_FAILED (-2) loading 'https://www.mendeley.com/reference-manager-desktop/'
+    at rejectAndCleanup (node:electron/js2c/browser_init:2:89109)
+    at finishListener (node:electron/js2c/browser_init:2:89271)
+    at WebContents.stopLoadingListener (node:electron/js2c/browser_init:2:89658)
+    at WebContents.emit (node:events:520:35)
+[2026-04-09 15:52:40.221] [error] Unhandled rejection TypeError: Object has been destroyed
+    at b.loadURL (node:electron/js2c/browser_init:2:94319)
+    at b.loadFile (node:electron/js2c/browser_init:2:94105)
+    at n.loadFile (node:electron/js2c/browser_init:2:20427)
+    at ae (/tmp/.mount_mendelkkyNVy/resources/app.asar/dist/main.js:2:991148)

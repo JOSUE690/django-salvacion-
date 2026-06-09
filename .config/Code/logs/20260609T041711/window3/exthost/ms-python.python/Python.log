@@ -1,0 +1,65 @@
+2026-06-09 04:33:26.755 [info] Experiment 'pythonSurveyNotificationcf' is active
+2026-06-09 04:33:26.767 [info] Native locator: Refresh started
+2026-06-09 04:33:26.919 [info] Native locator: Refresh started
+2026-06-09 04:33:26.938 [info] VS Code was launched from an activated environment: 'venv', selecting it as the interpreter for workspace.
+2026-06-09 04:33:26.949 [info] > pyenv which python
+2026-06-09 04:33:26.949 [info] cwd: .
+2026-06-09 04:33:26.950 [info] Conda environment manager found at: /work/alumnos/apps/anaconda3/bin/conda
+2026-06-09 04:33:26.950 [info] Using conda: /work/alumnos/apps/anaconda3/bin/conda
+2026-06-09 04:33:26.996 [info] Conda environment manager found at: /home/alumnos/anaconda3/bin/conda
+2026-06-09 04:33:26.996 [info] Conda set to: /work/alumnos/apps/anaconda3/bin/conda
+2026-06-09 04:33:27.070 [info] Active interpreter [/home/alumnos/mi_biblioteca]:  /home/alumnos/venv/bin/python
+2026-06-09 04:33:27.106 [info] Native locator: Refresh finished in 335 ms
+2026-06-09 04:33:27.111 [info] Python interpreter path: ~/venv/bin/python
+2026-06-09 04:33:29.631 [info] Starting Pylance language server.
+2026-06-09 04:35:58.818 [info] CreateEnv Trigger - Skipping for /home/alumnos/mi_biblioteca/asgi.py
+2026-06-09 04:35:59.350 [info] Send text to terminal: /home/alumnos/venv/bin/python /home/alumnos/mi_biblioteca/asgi.py
+2026-06-09 04:45:31.934 [info] Experiment 'pythonSurveyNotificationcf' is active
+2026-06-09 04:45:31.934 [info] Native locator: Refresh started
+2026-06-09 04:45:31.935 [info] Conda environment manager found at: /work/alumnos/apps/anaconda3/bin/conda
+2026-06-09 04:45:31.935 [info] Using conda: /work/alumnos/apps/anaconda3/bin/conda
+2026-06-09 04:45:32.050 [info] Conda environment manager found at: /home/alumnos/anaconda3/bin/conda
+2026-06-09 04:45:32.050 [info] Conda set to: /work/alumnos/apps/anaconda3/bin/conda
+2026-06-09 04:45:32.101 [info] Native locator: Refresh started
+2026-06-09 04:45:32.101 [info] Native locator: Refresh started
+2026-06-09 04:45:32.120 [info] Native locator: Refresh finished in 443 ms
+2026-06-09 04:45:32.122 [info] VS Code was launched from an activated environment: 'venv', selecting it as the interpreter for workspace.
+2026-06-09 04:45:32.249 [info] > pyenv which python
+2026-06-09 04:45:32.249 [info] cwd: ~/mi_biblioteca
+2026-06-09 04:45:32.278 [info] Python interpreter path: ~/venv/bin/python
+2026-06-09 04:45:34.305 [info] Starting Pylance language server.
+2026-06-09 04:45:35.812 [info] Native locator: Refresh started
+2026-06-09 04:45:35.888 [info] Conda environment manager found at: /work/alumnos/apps/anaconda3/bin/conda
+2026-06-09 04:45:35.888 [info] Conda set to: /work/alumnos/apps/anaconda3/bin/conda
+2026-06-09 04:45:35.908 [info] Conda environment manager found at: /home/alumnos/anaconda3/bin/conda
+2026-06-09 04:45:35.908 [info] Conda set to: /work/alumnos/apps/anaconda3/bin/conda
+2026-06-09 04:45:35.919 [info] Native locator: Refresh finished in 108 ms
+2026-06-09 04:45:35.929 [info] > pyenv which python
+2026-06-09 04:45:35.929 [info] cwd: ~/estudiantes
+2026-06-09 04:45:35.946 [error] [
+  'Failed to activate a workspace, Class name = v, completed in 134ms, has a falsy return value, Arg 1: <Uri:/home/alumnos/estudiantes/admin.py>, Return Value: undefined',
+  [Error: command 'python.getRecommendedEnvironment' already exists
+  	at Eg.registerCommand (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:530:47383)
+  	at Object.registerCommand (file:///snap/code/244/usr/share/code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:669:135830)
+  	at d.activate (/home/alumnos/.vscode/extensions/ms-python.python-2026.4.0-linux-x64/out/client/extension.js:2:533938)
+  	at /home/alumnos/.vscode/extensions/ms-python.python-2026.4.0-linux-x64/out/client/extension.js:2:2437
+  	at Array.map (<anonymous>)
+  	at v.activateWorkspace (/home/alumnos/.vscode/extensions/ms-python.python-2026.4.0-linux-x64/out/client/extension.js:2:2428)]
+]
+2026-06-09 04:45:35.954 [info] Python interpreter path: /usr/bin/python3
+2026-06-09 04:45:35.954 [info] Starting Pylance language server.
+2026-06-09 04:45:59.521 [info] Python interpreter path: ~/venv/bin/python
+2026-06-09 04:46:14.513 [info] Python interpreter path: /usr/bin/python3
+2026-06-09 04:47:39.610 [info] Python interpreter path: ~/venv/bin/python
+2026-06-09 04:48:57.653 [info] Python interpreter path: /usr/bin/python3
+2026-06-09 04:49:39.411 [info] Python interpreter path: ~/venv/bin/python
+2026-06-09 04:52:08.984 [info] Python interpreter path: /usr/bin/python3
+2026-06-09 05:00:08.297 [info] Python interpreter path: ~/venv/bin/python
+2026-06-09 05:00:20.346 [info] Python interpreter path: /usr/bin/python3
+2026-06-09 05:02:36.354 [info] Python interpreter path: ~/venv/bin/python
+2026-06-09 05:05:26.593 [info] Python interpreter path: /usr/bin/python3
+2026-06-09 05:23:00.027 [info] Python interpreter path: ~/venv/bin/python
+2026-06-09 05:28:15.244 [info] Python interpreter path: /usr/bin/python3
+2026-06-09 05:28:21.013 [error] Unable to find workspace for given file
+2026-06-09 05:33:49.162 [info] CreateEnv Trigger - Skipping for /home/alumnos/estudiantes/models.py
+2026-06-09 05:33:49.749 [info] Send text to terminal: /usr/bin/python3 /home/alumnos/estudiantes/models.py

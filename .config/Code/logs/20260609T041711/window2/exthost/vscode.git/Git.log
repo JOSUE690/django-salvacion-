@@ -1,0 +1,147 @@
+2026-06-09 04:19:20.619 [info] [main] Log level: Info
+2026-06-09 04:19:20.619 [info] [main] Validating found git in: "git"
+2026-06-09 04:19:20.619 [info] [main] Using git "2.43.0" from "git"
+2026-06-09 04:19:20.619 [info] [Model][doInitialScan] Initial repository scan started
+2026-06-09 04:19:20.619 [info] > git rev-parse --show-toplevel [3ms]
+2026-06-09 04:19:20.619 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.619 [info] > git rev-parse --show-toplevel [5ms]
+2026-06-09 04:19:20.619 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.619 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.619 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.619 [info] > git rev-parse --show-toplevel [2ms]
+2026-06-09 04:19:20.619 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.620 [info] > git rev-parse --show-toplevel [2ms]
+2026-06-09 04:19:20.620 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.627 [info] > git rev-parse --show-toplevel [2ms]
+2026-06-09 04:19:20.627 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.633 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.633 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.641 [info] > git rev-parse --show-toplevel [3ms]
+2026-06-09 04:19:20.641 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.647 [info] > git rev-parse --show-toplevel [2ms]
+2026-06-09 04:19:20.647 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.652 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.652 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.658 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.658 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.664 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.664 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.669 [info] > git rev-parse --show-toplevel [2ms]
+2026-06-09 04:19:20.669 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.675 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.675 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.681 [info] > git rev-parse --show-toplevel [2ms]
+2026-06-09 04:19:20.681 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.686 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.686 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.691 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.691 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.695 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.696 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.700 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.700 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.704 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.704 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.709 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.709 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.713 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.713 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.717 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.718 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.722 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.722 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.726 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.726 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.730 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.730 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.735 [info] > git rev-parse --show-toplevel [2ms]
+2026-06-09 04:19:20.735 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.740 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.740 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.744 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.744 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.748 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.748 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.752 [info] > git rev-parse --show-toplevel [2ms]
+2026-06-09 04:19:20.752 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.756 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.756 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.760 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.760 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.764 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.764 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.768 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.768 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.772 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.772 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.776 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.776 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.779 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:19:20.779 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:19:20.782 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-06-09 04:21:35.628 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:21:35.628 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:33:19.234 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/home/alumnos/.vscode/extensions/.af3c0307-cb8b-415b-9e6c-f15546d2e97e/". Error:Error: ENOENT: no such file or directory, realpath '/home/alumnos/.vscode/extensions/.af3c0307-cb8b-415b-9e6c-f15546d2e97e/'
+2026-06-09 04:33:20.471 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/home/alumnos/.vscode/extensions/.641924be-7254-4418-bbfa-cf9079280053/bundled/libs/debugpy/_vendored/pydevd/_pydevd_frame_eval/". Error:Error: ENOENT: no such file or directory, realpath '/home/alumnos/.vscode/extensions/.641924be-7254-4418-bbfa-cf9079280053/bundled/libs/debugpy/_vendored/pydevd/_pydevd_frame_eval/'
+2026-06-09 04:33:20.478 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/home/alumnos/.vscode/extensions/.641924be-7254-4418-bbfa-cf9079280053/bundled/libs/debugpy/_vendored/pydevd/pydevd_attach_to_process/linux_and_mac/". Error:Error: ENOENT: no such file or directory, realpath '/home/alumnos/.vscode/extensions/.641924be-7254-4418-bbfa-cf9079280053/bundled/libs/debugpy/_vendored/pydevd/pydevd_attach_to_process/linux_and_mac/'
+2026-06-09 04:33:24.281 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:33:24.281 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:33:24.390 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-09 04:33:24.390 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:33:25.752 [info] > git rev-parse --show-toplevel [20ms]
+2026-06-09 04:33:25.752 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 04:33:28.431 [info] > git rev-parse --show-toplevel [4ms]
+2026-06-09 04:33:28.431 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 05:28:21.082 [info] > git rev-parse --show-toplevel [12ms]
+2026-06-09 05:28:21.082 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 05:33:53.470 [info] > git rev-parse --show-toplevel [6ms]
+2026-06-09 05:33:53.484 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [8ms]
+2026-06-09 05:33:53.497 [info] [Model][openRepository] Opened repository (path): /home/alumnos/estudiantes
+2026-06-09 05:33:53.497 [info] [Model][openRepository] Opened repository (real path): /home/alumnos/estudiantes
+2026-06-09 05:33:53.497 [info] [Model][openRepository] Opened repository (kind): repository
+2026-06-09 05:33:53.525 [info] > git config --get commit.template [10ms]
+2026-06-09 05:33:53.525 [info] > git config --get --local core.virtualfilesystem [19ms]
+2026-06-09 05:33:53.525 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-09 05:33:53.548 [info] [Git][getRemotes] No remotes found in the git config file
+2026-06-09 05:33:53.554 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [7ms]
+2026-06-09 05:33:53.554 [warning] [Git][getBranch] No such branch: master
+2026-06-09 05:33:53.571 [info] > git status -z -uall [11ms]
+2026-06-09 05:33:53.571 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-06-09 05:33:53.591 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [9ms]
+2026-06-09 05:33:53.591 [warning] [Git][getBranch] No such branch: master
+2026-06-09 05:33:53.591 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for master: Error: No such branch: master.
+2026-06-09 05:33:53.600 [info] > git config --get commit.template [9ms]
+2026-06-09 05:33:53.607 [info] [Git][getRemotes] No remotes found in the git config file
+2026-06-09 05:33:53.608 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2026-06-09 05:33:53.608 [warning] [Git][getBranch] No such branch: master
+2026-06-09 05:33:53.618 [info] > git status -z -uall [6ms]
+2026-06-09 05:33:53.619 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-06-09 05:33:54.069 [info] > git check-ignore -v -z --stdin [5ms]
+2026-06-09 05:34:46.574 [info] > git rev-parse --show-toplevel [5ms]
+2026-06-09 05:34:46.574 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-06-09 05:36:45.026 [info] > git rev-parse --show-toplevel [2ms]
+2026-06-09 05:36:45.042 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [9ms]
+2026-06-09 05:36:45.050 [info] [Model][openRepository] Opened repository (path): /home/alumnos
+2026-06-09 05:36:45.050 [info] [Model][openRepository] Opened repository (real path): /home/alumnos
+2026-06-09 05:36:45.050 [info] [Model][openRepository] Opened repository (kind): repository
+2026-06-09 05:36:45.069 [info] > git config --get commit.template [3ms]
+2026-06-09 05:36:45.069 [info] > git config --get --local core.virtualfilesystem [10ms]
+2026-06-09 05:36:45.069 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-09 05:36:45.078 [info] [Git][getRemotes] No remotes found in the git config file
+2026-06-09 05:36:45.079 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-06-09 05:36:45.079 [warning] [Git][getBranch] No such branch: main
+2026-06-09 05:36:45.092 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-06-09 05:36:45.194 [info] > git status -z -uall [110ms] (cancelled)
+2026-06-09 05:36:45.195 [info] > git check-ignore -v -z --stdin [1ms]
+2026-06-09 05:36:45.298 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2026-06-09 05:36:45.298 [warning] [Git][getBranch] No such branch: main
+2026-06-09 05:36:45.298 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for main: Error: No such branch: main.
+2026-06-09 05:36:45.314 [info] > git config --get commit.template [17ms]
+2026-06-09 05:36:45.319 [info] [Git][getRemotes] No remotes found in the git config file
+2026-06-09 05:36:45.320 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-06-09 05:36:45.320 [warning] [Git][getBranch] No such branch: main
+2026-06-09 05:36:46.157 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [827ms]
+2026-06-09 05:36:46.196 [info] > git check-ignore -v -z --stdin [30ms]
+2026-06-09 05:36:46.196 [info] > git check-ignore -v -z --stdin [21ms]
+2026-06-09 05:36:46.202 [info] > git status -z -uall [877ms] (cancelled)
+2026-06-09 05:36:46.214 [info] > git check-ignore -v -z --stdin [2ms]

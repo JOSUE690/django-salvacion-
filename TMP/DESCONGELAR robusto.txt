@@ -1,0 +1,27 @@
+DESCONGELAR robusto
+
+sudo nano /usr/local/bin/descongelar
+
+#!/bin/bash
+
+sudo overlayroot-chroot <<EOF
+echo 'overlayroot_cfgdisk="disabled"' > /etc/overlayroot.conf
+echo 'overlayroot=""' >> /etc/overlayroot.conf
+update-initramfs -u
+EOF
+
+reboot
+Guardar: 
+CRTL+O
+Enter
+CRTL+x
+
+permisos:
+sudo chmod +x /usr/local/bin/descongelar
+
+Prueba de estado: 
+cat /etc/overlayroot.conf
+
+Si está descongelado debe mostrar:
+overlayroot_cfgdisk="disabled"
+overlayroot="" 

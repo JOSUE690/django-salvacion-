@@ -1,0 +1,46 @@
+2026-06-09 04:14:18.598637 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#ff94b(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 51434, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:18.598758 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#67808(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 51434, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:18.598793 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#e128b(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 51434, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:18.598825 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#4fd30(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 51434, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:18.598857 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#87a8f(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 51434, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:18.598890 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#a014b(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 51434, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:18.937906 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#4bb77(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 51448, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:18.938014 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#afa52(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 51448, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:19.253014 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#49eae(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 51454, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:19.748346 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#30cef(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 51468, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:20.147783 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#f6400(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 51476, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:21.576521 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#fab29(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 33814, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:21.910951 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#897ee(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 33830, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:21.911081 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#3198b(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 33830, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:21.911131 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#7f208(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 33830, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:21.911176 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#10940(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 33830, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:21.911233 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#5d532(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 33830, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:21.911290 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#31fb1(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 33830, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:22.149950 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#75393(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 33832, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:22.150069 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#dfb1f(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 33832, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:22.910305 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#24a21(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 33838, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:14:26.599010 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#897ee(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 33850, details: null, rawResponse: null, trailers: {})
+2026-06-09 04:15:50.474904 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#897ee(null) failed
+	GrpcError: gRPC Error (code: 14, codeName: UNAVAILABLE, message: Error connecting: SocketException: Connection refused (OS Error: Connection refused, errno = 111), address = ratings.ubuntu.com, port = 33396, details: null, rawResponse: null, trailers: {})

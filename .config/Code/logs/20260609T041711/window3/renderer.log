@@ -1,0 +1,15 @@
+2026-06-09 04:21:36.716 [info] Started local extension host with pid 7573.
+2026-06-09 04:21:37.466 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-06-09 04:21:37.784 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-06-09 04:21:39.560 [info] [perf] Render performance baseline is 45ms
+2026-06-09 04:21:42.467 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-06-09 04:33:24.283 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-06-09 04:36:00.646 [error] An unknown error occurred. Please consult the log for more details.
+2026-06-09 04:45:30.122 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-06-09 04:45:30.311 [info] ChatSessionStore: Workspace transition from 5e28f1926343c0996b874b19477ee5b1 to 1db36526417c36443deacf68023152a2
+2026-06-09 04:45:30.321 [info] ChatSessionStore: Found 1 files in old storage location
+2026-06-09 04:45:30.332 [info] ChatSessionStore: Copied 1 chat session files from file:///home/alumnos/.config/Code/User/workspaceStorage/5e28f1926343c0996b874b19477ee5b1/chatSessions to file:///home/alumnos/.config/Code/User/workspaceStorage/1db36526417c36443deacf68023152a2/chatSessions (originals preserved at old location)
+2026-06-09 04:45:30.353 [info] Started local extension host with pid 10587.
+2026-06-09 04:45:35.803 [error] An unknown error occurred. Please consult the log for more details.
+2026-06-09 05:34:32.550 [error] An unknown error occurred. Please consult the log for more details.
+2026-06-09 05:35:12.590 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted

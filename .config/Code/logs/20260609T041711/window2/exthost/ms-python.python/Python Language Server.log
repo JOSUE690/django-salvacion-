@@ -1,0 +1,139 @@
+2026-06-09 04:33:27.324 [info] Client: Pylance client (2026.2.1) started with python extension (2026.4.0)
+2026-06-09 04:33:28.000 [info] (9056): Server root directory: file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist
+2026-06-09 04:33:28.003 [info] (9056): Pylance language server 2026.2.1 (pyright version 1.1.408, commit 138238b4) starting
+2026-06-09 04:33:28.013 [info] (9056): Starting service instance "alumnos" for workspace "/home/alumnos"
+2026-06-09 04:33:29.392 [info] (9056): Loading background bundle file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/copilot-background.bundle.js into file:///home/alumnos...
+2026-06-09 04:33:29.616 [info] (9056): FG(alumnos): Setting environmentName for service "alumnos": "3.13.9 (venv venv)"
+2026-06-09 04:33:29.617 [info] (9056): FG(alumnos): Setting pythonPath for service "alumnos": "/home/alumnos/venv/bin/python"
+2026-06-09 04:33:29.617 [info] (9056): FG(alumnos): No include entries specified; assuming /home/alumnos
+2026-06-09 04:33:29.618 [info] (9056): FG(alumnos): Auto-excluding **/node_modules
+2026-06-09 04:33:29.618 [info] (9056): FG(alumnos): Auto-excluding **/__pycache__
+2026-06-09 04:33:29.619 [info] (9056): FG(alumnos): Auto-excluding **/.*
+2026-06-09 04:33:29.650 [info] (9056): FG(alumnos): Assuming Python version 3.13.9.final.0
+2026-06-09 04:33:29.790 [info] (9056): [Editable Installs] Starting dynamic pth file resolution for Python: /home/alumnos/venv/bin/python
+2026-06-09 04:33:29.791 [info] (9056): [Editable Installs] No sandbox available for Python /home/alumnos/venv/bin/python. Dynamic pth file resolution requires Python 3.13 or later.
+2026-06-09 04:33:31.043 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Desktop/Trabajo/apps/Android" -> "file:///work/alumnos/apps/Android"
+2026-06-09 04:33:31.239 [info] (9056): FG(alumnos): Auto-excluding /home/alumnos/Desktop/Trabajo/apps/anaconda3
+2026-06-09 04:33:32.105 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Downloads" -> "file:///work/alumnos/descargas"
+2026-06-09 04:33:32.105 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/R" -> "file:///work/alumnos/apps/R"
+2026-06-09 04:33:32.105 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Trabajo" -> "file:///work/alumnos"
+2026-06-09 04:33:32.169 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/anaconda3" -> "file:///work/alumnos/apps/anaconda3"
+2026-06-09 04:33:32.169 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/flutter" -> "file:///work/alumnos/apps/flutter"
+2026-06-09 04:33:32.171 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/brave/current" -> "file:///home/alumnos/snap/brave/632"
+2026-06-09 04:33:32.172 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/code/current" -> "file:///home/alumnos/snap/code/244"
+2026-06-09 04:33:32.172 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/firefox/current" -> "file:///home/alumnos/snap/firefox/8054"
+2026-06-09 04:33:32.173 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/firmware-updater/current" -> "file:///home/alumnos/snap/firmware-updater/226"
+2026-06-09 04:33:32.174 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/snap-store/current" -> "file:///home/alumnos/snap/snap-store/1367"
+2026-06-09 04:33:32.175 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/snapd-desktop-integration/current" -> "file:///home/alumnos/snap/snapd-desktop-integration/361"
+2026-06-09 04:33:32.175 [info] (9056): FG(alumnos): Auto-excluding /home/alumnos/venv
+2026-06-09 04:33:32.175 [info] (9056): FG(alumnos): Found 119 source files
+2026-06-09 04:33:32.196 [info] (9056): PQ(alumnos): Priority queue background worker(2) root directory: file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist
+2026-06-09 04:33:32.196 [info] (9056): PQ(alumnos): Priority queue background worker(2) started
+2026-06-09 04:33:32.198 [info] (9056): Settings have not changed. Skipping update.
+2026-06-09 04:33:32.199 [info] (9056): Starting Mcp server id:46127 ...
+2026-06-09 04:37:47.161 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Desktop/Trabajo/apps/Android" -> "file:///work/alumnos/apps/Android"
+2026-06-09 04:37:47.383 [info] (9056): FG(alumnos): Auto-excluding /home/alumnos/Desktop/Trabajo/apps/anaconda3
+2026-06-09 04:37:48.220 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Downloads" -> "file:///work/alumnos/descargas"
+2026-06-09 04:37:48.221 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/R" -> "file:///work/alumnos/apps/R"
+2026-06-09 04:37:48.221 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Trabajo" -> "file:///work/alumnos"
+2026-06-09 04:37:48.228 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/anaconda3" -> "file:///work/alumnos/apps/anaconda3"
+2026-06-09 04:37:48.228 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/flutter" -> "file:///work/alumnos/apps/flutter"
+2026-06-09 04:37:48.231 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/brave/current" -> "file:///home/alumnos/snap/brave/636"
+2026-06-09 04:37:48.231 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/code/current" -> "file:///home/alumnos/snap/code/244"
+2026-06-09 04:37:48.232 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/firefox/current" -> "file:///home/alumnos/snap/firefox/8054"
+2026-06-09 04:37:48.233 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/firmware-updater/current" -> "file:///home/alumnos/snap/firmware-updater/226"
+2026-06-09 04:37:48.233 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/snap-store/current" -> "file:///home/alumnos/snap/snap-store/1367"
+2026-06-09 04:37:48.234 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/snapd-desktop-integration/current" -> "file:///home/alumnos/snap/snapd-desktop-integration/361"
+2026-06-09 04:37:48.234 [info] (9056): FG(alumnos): Auto-excluding /home/alumnos/venv
+2026-06-09 04:37:48.234 [info] (9056): FG(alumnos): Found 119 source files
+2026-06-09 04:41:03.972 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Desktop/Trabajo/apps/Android" -> "file:///work/alumnos/apps/Android"
+2026-06-09 04:41:04.147 [info] (9056): FG(alumnos): Auto-excluding /home/alumnos/Desktop/Trabajo/apps/anaconda3
+2026-06-09 04:41:04.948 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Downloads" -> "file:///work/alumnos/descargas"
+2026-06-09 04:41:04.950 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/R" -> "file:///work/alumnos/apps/R"
+2026-06-09 04:41:04.950 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Trabajo" -> "file:///work/alumnos"
+2026-06-09 04:41:04.957 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/anaconda3" -> "file:///work/alumnos/apps/anaconda3"
+2026-06-09 04:41:04.958 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/flutter" -> "file:///work/alumnos/apps/flutter"
+2026-06-09 04:41:04.960 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/brave/current" -> "file:///home/alumnos/snap/brave/636"
+2026-06-09 04:41:04.961 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/code/current" -> "file:///home/alumnos/snap/code/244"
+2026-06-09 04:41:04.961 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/firefox/current" -> "file:///home/alumnos/snap/firefox/8054"
+2026-06-09 04:41:04.962 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/firmware-updater/current" -> "file:///home/alumnos/snap/firmware-updater/226"
+2026-06-09 04:41:04.962 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/snap-store/current" -> "file:///home/alumnos/snap/snap-store/1367"
+2026-06-09 04:41:04.963 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/snapd-desktop-integration/current" -> "file:///home/alumnos/snap/snapd-desktop-integration/361"
+2026-06-09 04:41:04.963 [info] (9056): FG(alumnos): Auto-excluding /home/alumnos/venv
+2026-06-09 04:41:04.963 [info] (9056): FG(alumnos): Found 126 source files
+2026-06-09 04:49:11.361 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Desktop/Trabajo/apps/Android" -> "file:///work/alumnos/apps/Android"
+2026-06-09 04:49:11.526 [info] (9056): FG(alumnos): Auto-excluding /home/alumnos/Desktop/Trabajo/apps/anaconda3
+2026-06-09 04:49:12.309 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Downloads" -> "file:///work/alumnos/descargas"
+2026-06-09 04:49:12.310 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/R" -> "file:///work/alumnos/apps/R"
+2026-06-09 04:49:12.311 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Trabajo" -> "file:///work/alumnos"
+2026-06-09 04:49:12.316 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/anaconda3" -> "file:///work/alumnos/apps/anaconda3"
+2026-06-09 04:49:12.317 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/flutter" -> "file:///work/alumnos/apps/flutter"
+2026-06-09 04:49:12.319 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/brave/current" -> "file:///home/alumnos/snap/brave/636"
+2026-06-09 04:49:12.319 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/code/current" -> "file:///home/alumnos/snap/code/244"
+2026-06-09 04:49:12.320 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/firefox/current" -> "file:///home/alumnos/snap/firefox/8054"
+2026-06-09 04:49:12.321 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/firmware-updater/current" -> "file:///home/alumnos/snap/firmware-updater/226"
+2026-06-09 04:49:12.321 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/snap-store/current" -> "file:///home/alumnos/snap/snap-store/1367"
+2026-06-09 04:49:12.322 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/snapd-desktop-integration/current" -> "file:///home/alumnos/snap/snapd-desktop-integration/361"
+2026-06-09 04:49:12.322 [info] (9056): FG(alumnos): Auto-excluding /home/alumnos/venv
+2026-06-09 04:49:12.322 [info] (9056): FG(alumnos): Found 127 source files
+2026-06-09 05:00:47.865 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Desktop/Trabajo/apps/Android" -> "file:///work/alumnos/apps/Android"
+2026-06-09 05:00:48.041 [info] (9056): FG(alumnos): Auto-excluding /home/alumnos/Desktop/Trabajo/apps/anaconda3
+2026-06-09 05:00:48.828 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Downloads" -> "file:///work/alumnos/descargas"
+2026-06-09 05:00:48.830 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/R" -> "file:///work/alumnos/apps/R"
+2026-06-09 05:00:48.830 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Trabajo" -> "file:///work/alumnos"
+2026-06-09 05:00:48.836 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/anaconda3" -> "file:///work/alumnos/apps/anaconda3"
+2026-06-09 05:00:48.836 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/flutter" -> "file:///work/alumnos/apps/flutter"
+2026-06-09 05:00:48.839 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/brave/current" -> "file:///home/alumnos/snap/brave/636"
+2026-06-09 05:00:48.840 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/code/current" -> "file:///home/alumnos/snap/code/244"
+2026-06-09 05:00:48.841 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/firefox/current" -> "file:///home/alumnos/snap/firefox/8054"
+2026-06-09 05:00:48.842 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/firmware-updater/current" -> "file:///home/alumnos/snap/firmware-updater/226"
+2026-06-09 05:00:48.843 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/snap-store/current" -> "file:///home/alumnos/snap/snap-store/1367"
+2026-06-09 05:00:48.843 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/snapd-desktop-integration/current" -> "file:///home/alumnos/snap/snapd-desktop-integration/361"
+2026-06-09 05:00:48.844 [info] (9056): FG(alumnos): Auto-excluding /home/alumnos/venv
+2026-06-09 05:00:48.844 [info] (9056): FG(alumnos): Found 127 source files
+2026-06-09 05:02:53.189 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Desktop/Trabajo/apps/Android" -> "file:///work/alumnos/apps/Android"
+2026-06-09 05:02:53.452 [info] (9056): FG(alumnos): Auto-excluding /home/alumnos/Desktop/Trabajo/apps/anaconda3
+2026-06-09 05:02:54.250 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Downloads" -> "file:///work/alumnos/descargas"
+2026-06-09 05:02:54.251 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/R" -> "file:///work/alumnos/apps/R"
+2026-06-09 05:02:54.251 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Trabajo" -> "file:///work/alumnos"
+2026-06-09 05:02:54.258 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/anaconda3" -> "file:///work/alumnos/apps/anaconda3"
+2026-06-09 05:02:54.258 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/flutter" -> "file:///work/alumnos/apps/flutter"
+2026-06-09 05:02:54.260 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/brave/current" -> "file:///home/alumnos/snap/brave/636"
+2026-06-09 05:02:54.260 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/code/current" -> "file:///home/alumnos/snap/code/244"
+2026-06-09 05:02:54.261 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/firefox/current" -> "file:///home/alumnos/snap/firefox/8054"
+2026-06-09 05:02:54.261 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/firmware-updater/current" -> "file:///home/alumnos/snap/firmware-updater/226"
+2026-06-09 05:02:54.262 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/snap-store/current" -> "file:///home/alumnos/snap/snap-store/1367"
+2026-06-09 05:02:54.262 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/snapd-desktop-integration/current" -> "file:///home/alumnos/snap/snapd-desktop-integration/361"
+2026-06-09 05:02:54.262 [info] (9056): FG(alumnos): Auto-excluding /home/alumnos/venv
+2026-06-09 05:02:54.262 [info] (9056): FG(alumnos): Found 128 source files
+2026-06-09 05:02:55.710 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Desktop/Trabajo/apps/Android" -> "file:///work/alumnos/apps/Android"
+2026-06-09 05:02:55.865 [info] (9056): FG(alumnos): Auto-excluding /home/alumnos/Desktop/Trabajo/apps/anaconda3
+2026-06-09 05:02:56.630 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Downloads" -> "file:///work/alumnos/descargas"
+2026-06-09 05:02:56.631 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/R" -> "file:///work/alumnos/apps/R"
+2026-06-09 05:02:56.632 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Trabajo" -> "file:///work/alumnos"
+2026-06-09 05:02:56.643 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/anaconda3" -> "file:///work/alumnos/apps/anaconda3"
+2026-06-09 05:02:56.643 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/flutter" -> "file:///work/alumnos/apps/flutter"
+2026-06-09 05:02:56.645 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/brave/current" -> "file:///home/alumnos/snap/brave/636"
+2026-06-09 05:02:56.646 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/code/current" -> "file:///home/alumnos/snap/code/244"
+2026-06-09 05:02:56.646 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/firefox/current" -> "file:///home/alumnos/snap/firefox/8054"
+2026-06-09 05:02:56.647 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/firmware-updater/current" -> "file:///home/alumnos/snap/firmware-updater/226"
+2026-06-09 05:02:56.647 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/snap-store/current" -> "file:///home/alumnos/snap/snap-store/1367"
+2026-06-09 05:02:56.648 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/snapd-desktop-integration/current" -> "file:///home/alumnos/snap/snapd-desktop-integration/361"
+2026-06-09 05:02:56.648 [info] (9056): FG(alumnos): Auto-excluding /home/alumnos/venv
+2026-06-09 05:02:56.648 [info] (9056): FG(alumnos): Found 128 source files
+2026-06-09 05:05:28.155 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Desktop/Trabajo/apps/Android" -> "file:///work/alumnos/apps/Android"
+2026-06-09 05:05:28.350 [info] (9056): FG(alumnos): Auto-excluding /home/alumnos/Desktop/Trabajo/apps/anaconda3
+2026-06-09 05:05:29.248 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Downloads" -> "file:///work/alumnos/descargas"
+2026-06-09 05:05:29.250 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/R" -> "file:///work/alumnos/apps/R"
+2026-06-09 05:05:29.250 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/Trabajo" -> "file:///work/alumnos"
+2026-06-09 05:05:29.257 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/anaconda3" -> "file:///work/alumnos/apps/anaconda3"
+2026-06-09 05:05:29.257 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/flutter" -> "file:///work/alumnos/apps/flutter"
+2026-06-09 05:05:29.260 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/brave/current" -> "file:///home/alumnos/snap/brave/636"
+2026-06-09 05:05:29.261 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/code/current" -> "file:///home/alumnos/snap/code/244"
+2026-06-09 05:05:29.262 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/firefox/current" -> "file:///home/alumnos/snap/firefox/8054"
+2026-06-09 05:05:29.263 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/firmware-updater/current" -> "file:///home/alumnos/snap/firmware-updater/226"
+2026-06-09 05:05:29.264 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/snap-store/current" -> "file:///home/alumnos/snap/snap-store/1367"
+2026-06-09 05:05:29.265 [info] (9056): FG(alumnos): Skipping recursive symlink "file:///home/alumnos/snap/snapd-desktop-integration/current" -> "file:///home/alumnos/snap/snapd-desktop-integration/361"
+2026-06-09 05:05:29.265 [info] (9056): FG(alumnos): Auto-excluding /home/alumnos/venv
+2026-06-09 05:05:29.265 [info] (9056): FG(alumnos): Found 129 source files
+2026-06-09 05:28:21.145 [info] (9056): Settings have not changed. Skipping update.

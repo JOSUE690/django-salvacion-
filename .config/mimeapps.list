@@ -1,0 +1,8 @@
+
+[Default Applications]
+x-scheme-handler/jetbrains=jetbrainsd.desktop
+text/html=brave_brave.desktop
+x-scheme-handler/http=brave_brave.desktop
+x-scheme-handler/https=brave_brave.desktop
+x-scheme-handler/about=brave_brave.desktop
+x-scheme-handler/unknown=brave_brave.desktop

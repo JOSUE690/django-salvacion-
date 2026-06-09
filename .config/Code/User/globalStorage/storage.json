@@ -1,0 +1,139 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "e1fb619d23e9a5d2c36e6d59535bba205a95a247aa1f8c22ef46f4e2ff6edae6",
+    "telemetry.devDeviceId": "6f2453da-d3c7-4c18-9b4f-6504a5aa9afb",
+    "backupWorkspaces": {
+        "workspaces": [
+            {
+                "id": "1db36526417c36443deacf68023152a2",
+                "configURIPath": "file:///home/alumnos/.config/Code/Workspaces/1780998330634/workspace.json"
+            }
+        ],
+        "folders": [
+            {
+                "folderUri": "file:///home/alumnos"
+            },
+            {
+                "folderUri": "file:///home/alumnos/mi_biblioteca"
+            }
+        ],
+        "emptyWindows": [
+            {
+                "backupFolder": "1780996632321"
+            }
+        ]
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/alumnos": "__default__profile__",
+            "file:///home/alumnos/mi_biblioteca": "__default__profile__"
+        },
+        "emptyWindows": {
+            "1780996632321": "__default__profile__"
+        }
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#121314",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#bfbfbf",
+            "background": "#121314",
+            "editorBackground": "#121314",
+            "titleBarBackground": "#191a1b",
+            "titleBarBorder": "#2a2b2c",
+            "activityBarBackground": "#191a1b",
+            "activityBarBorder": "#2a2b2c",
+            "sideBarBackground": "#191a1b",
+            "sideBarBorder": "#2a2b2c",
+            "statusBarBackground": "#191a1b",
+            "statusBarBorder": "#2a2b2c",
+            "statusBarNoFolderBackground": "#191a1b"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 300,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "workspaceIdentifier": {
+                "id": "1db36526417c36443deacf68023152a2",
+                "configURIPath": "file:///home/alumnos/.config/Code/Workspaces/1780998330634/workspace.json"
+            },
+            "backupPath": "/home/alumnos/.config/Code/Backups/1db36526417c36443deacf68023152a2",
+            "uiState": {
+                "mode": 0,
+                "x": 66,
+                "y": 32,
+                "width": 1300,
+                "height": 736
+            }
+        },
+        "openedWindows": [
+            {
+                "backupPath": "/home/alumnos/.config/Code/Backups/1780996632321",
+                "uiState": {
+                    "mode": 0,
+                    "x": 66,
+                    "y": 32,
+                    "width": 1300,
+                    "height": 736
+                }
+            },
+            {
+                "folder": "file:///home/alumnos",
+                "backupPath": "/home/alumnos/.config/Code/Backups/e18714c2a3ec05b07746330899fa3bef",
+                "uiState": {
+                    "mode": 0,
+                    "x": 66,
+                    "y": 32,
+                    "width": 1300,
+                    "height": 736
+                }
+            },
+            {
+                "workspaceIdentifier": {
+                    "id": "1db36526417c36443deacf68023152a2",
+                    "configURIPath": "file:///home/alumnos/.config/Code/Workspaces/1780998330634/workspace.json"
+                },
+                "backupPath": "/home/alumnos/.config/Code/Backups/1db36526417c36443deacf68023152a2",
+                "uiState": {
+                    "mode": 0,
+                    "x": 66,
+                    "y": 32,
+                    "width": 1300,
+                    "height": 736
+                }
+            }
+        ]
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 300,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "e7d6c5ba947322e169af782d26704771": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "5e28f1926343c0996b874b19477ee5b1": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "1db36526417c36443deacf68023152a2": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}

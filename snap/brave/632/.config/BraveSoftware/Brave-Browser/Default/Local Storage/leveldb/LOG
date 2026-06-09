@@ -1,0 +1,8 @@
+2026/06/05-02:25:56.366 5 Creating DB /home/alumnos/snap/brave/632/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb since it was missing.
+2026/06/05-02:25:56.379 5 Reusing MANIFEST /home/alumnos/snap/brave/632/.config/BraveSoftware/Brave-Browser/Default/Local Storage/leveldb/MANIFEST-000001
+2026/06/05-03:08:31.038 5 Level-0 table #5: started
+2026/06/05-03:08:31.045 5 Level-0 table #5: 21651 bytes OK
+2026/06/05-03:08:31.050 5 Delete type=0 #3
+2026/06/05-03:50:48.875 7 Level-0 table #7: started
+2026/06/05-03:50:48.885 7 Level-0 table #7: 22260 bytes OK
+2026/06/05-03:50:48.891 7 Delete type=0 #4

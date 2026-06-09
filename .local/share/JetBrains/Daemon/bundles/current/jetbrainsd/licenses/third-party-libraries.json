@@ -1,0 +1,401 @@
+[
+    {
+        "name": "ch.qos.logback:logback-classic",
+        "version": "1.5.25",
+        "url": "http://www.qos.ch",
+        "license": "Eclipse Public License - v 1.0",
+        "licenseUrl": "https://www.eclipse.org/legal/epl-v10.html"
+    },
+    {
+        "name": "ch.qos.logback:logback-core",
+        "version": "1.5.25",
+        "url": "http://www.qos.ch",
+        "license": "Eclipse Public License - v 1.0",
+        "licenseUrl": "https://www.eclipse.org/legal/epl-v10.html"
+    },
+    {
+        "name": "co.touchlab:stately-concurrency",
+        "version": "2.1.0",
+        "url": "https://github.com/touchlab/Stately",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "co.touchlab:stately-concurrency-jvm",
+        "version": "2.1.0",
+        "url": "https://github.com/touchlab/Stately",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "co.touchlab:stately-concurrent-collections",
+        "version": "2.1.0",
+        "url": "https://github.com/touchlab/Stately",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "co.touchlab:stately-concurrent-collections-jvm",
+        "version": "2.1.0",
+        "url": "https://github.com/touchlab/Stately",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "co.touchlab:stately-strict",
+        "version": "2.1.0",
+        "url": "https://github.com/touchlab/Stately",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "co.touchlab:stately-strict-jvm",
+        "version": "2.1.0",
+        "url": "https://github.com/touchlab/Stately",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "com.typesafe:config",
+        "version": "1.4.4",
+        "url": "https://github.com/lightbend/config",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.insert-koin:koin-core",
+        "version": "4.1.1",
+        "url": "https://insert-koin.io/",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.insert-koin:koin-core-jvm",
+        "version": "4.1.1",
+        "url": "https://insert-koin.io/",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-client-cio",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-client-cio-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-client-content-negotiation",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-client-content-negotiation-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-client-core",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-client-core-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-client-logging",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-client-logging-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-events",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-events-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-http",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-http-cio",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-http-cio-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-http-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-io",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-io-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-network",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-network-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-network-tls",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-network-tls-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-serialization",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-serialization-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-serialization-kotlinx",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-serialization-kotlinx-json",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-serialization-kotlinx-json-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-serialization-kotlinx-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-server-cio",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-server-cio-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-server-content-negotiation",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-server-content-negotiation-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-server-core",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-server-core-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-server-status-pages",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-server-status-pages-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-server-websockets",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-server-websockets-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-sse",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-sse-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-utils",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-utils-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-websocket-serialization",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-websocket-serialization-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-websockets",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "io.ktor:ktor-websockets-jvm",
+        "version": "3.3.0",
+        "url": "https://github.com/ktorio/ktor",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "net.java.dev.jna:jna-platform",
+        "version": "5.17.0",
+        "url": "https://github.com/java-native-access/jna",
+        "license": "Apache License, Version 2.0",
+        "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+        "name": "org.slf4j:slf4j-api",
+        "version": "2.0.17",
+        "url": "http://www.slf4j.org",
+        "license": "MIT License",
+        "licenseUrl": "https://opensource.org/licenses/MIT"
+    }
+]

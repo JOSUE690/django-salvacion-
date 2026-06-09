@@ -1,0 +1,44 @@
+00:00:00.000147 main     VirtualBox XPCOM Server 7.0.16_Ubuntu r162802 linux.amd64 (Mar 11 2026 17:38:49) release log
+00:00:00.000149 main     Log opened 2026-04-10T17:00:13.190543000Z
+00:00:00.000150 main     Build Type: release
+00:00:00.000152 main     OS Product: Linux
+00:00:00.000153 main     OS Release: 6.17.0-20-generic
+00:00:00.000154 main     OS Version: #20~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Mar 19 01:28:37 UTC 2
+00:00:00.000186 main     DMI Product Name: NUC8i7BEH
+00:00:00.000194 main     DMI Product Version: J72992-306
+00:00:00.000199 main     Firmware type: UEFI
+00:00:00.000812 main     Secure Boot: Disabled
+00:00:00.000845 main     Host RAM: 31953MB (31.2GB) total, 28712MB (28.0GB) available
+00:00:00.000847 main     Executable: /usr/lib/virtualbox/VBoxSVC
+00:00:00.000847 main     Process ID: 7956
+00:00:00.000847 main     Package type: LINUX_64BITS_GENERIC (OSE)
+00:00:00.001788 main     IPC socket path: /tmp/.vbox-alumnos-ipc/ipcd
+00:00:00.104953 nspr-2   VirtualBox: object creation starts
+00:00:00.105020 nspr-2   Home directory: '/home/alumnos/.config/VirtualBox'
+00:00:00.113248 nspr-2   HostDnsMonitor: initializing
+00:00:00.113493 nspr-2   NAT: resolv.conf: nameserver 127.0.0.53
+00:00:00.113499 nspr-2   NAT: resolv.conf: ignoring "options edns0 trust-ad"
+00:00:00.113512 nspr-2   HostDnsMonitor: updating information
+00:00:00.113520 nspr-2   HostDnsMonitor: old information
+00:00:00.113522 nspr-2     no server entries
+00:00:00.113524 nspr-2     no domain set
+00:00:00.113525 nspr-2     no search string entries
+00:00:00.113527 nspr-2   HostDnsMonitor: new information
+00:00:00.113528 nspr-2     server 1: 127.0.0.53
+00:00:00.113530 nspr-2     domain: alumnosuio.ute.edu.ec
+00:00:00.113532 nspr-2     search string 1: alumnosuio.ute.edu.ec
+00:00:00.115493 nspr-2   VD: VDInit finished with VINF_SUCCESS
+00:00:00.115566 nspr-2   ERROR [COM]: aRC=NS_ERROR_FAILURE (0x80004005) aIID={aac6c7cb-a371-4c58-ab51-0616896b2f2c} aComponent={SystemPropertiesWrap} aText={Cannot determine default Guest Additions ISO location. Most likely they are not available}, preserve=false aResultDetail=0
+00:00:00.116514 nspr-2   VirtualBox: object created
+00:00:00.537246 nspr-4   Saving settings file "/home/alumnos/.config/VirtualBox/VirtualBox.xml" with version "1.12-linux"
+00:00:00.542538 nspr-4   Finished saving settings file "/home/alumnos/.config/VirtualBox/VirtualBox.xml"
+00:00:00.583448 nspr-2   Saving settings file "/home/alumnos/.config/VirtualBox/VirtualBox.xml" with version "1.12-linux"
+00:00:00.588426 nspr-2   Finished saving settings file "/home/alumnos/.config/VirtualBox/VirtualBox.xml"
+00:00:00.620291 nspr-4   WARNING [COM]: aRC=NS_ERROR_FAILURE (0x80004005) aIID={e54f6256-97a7-4947-8a78-10c013ddf4b8} aComponent={HostWrap} aText={VirtualBox is not currently allowed to access USB devices.  You can change this by adding your user to the 'vboxusers' group.  Please see the user manual for a more detailed explanation}, preserve=false aResultDetail=0
+00:00:00.899542 nspr-3   Saving settings file "/home/alumnos/.config/VirtualBox/VirtualBox.xml" with version "1.12-linux"
+00:00:00.905632 nspr-3   Finished saving settings file "/home/alumnos/.config/VirtualBox/VirtualBox.xml"
+00:00:10.475656 main     VirtualBox: object deletion starts
+00:00:10.476749 main     HostDnsMonitor: shutting down ...
+00:00:10.477380 main     HostDnsMonitor: shut down
+00:00:10.489248 Watcher  ERROR [COM]: aRC=E_ACCESSDENIED (0x80070005) aIID={7682d5eb-f00e-44f1-8ca2-99d08b1cd607} aComponent={VirtualBoxWrap} aText={The object is not ready}, preserve=false aResultDetail=0
+00:00:10.489480 main     VirtualBox: object deleted

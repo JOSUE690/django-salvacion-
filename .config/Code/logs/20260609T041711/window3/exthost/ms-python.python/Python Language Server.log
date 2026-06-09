@@ -1,0 +1,115 @@
+2026-06-09 04:33:27.709 [info] Client: Pylance client (2026.2.1) started with python extension (2026.4.0)
+2026-06-09 04:33:28.460 [info] (9085): Server root directory: file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist
+2026-06-09 04:33:28.460 [info] (9085): Pylance language server 2026.2.1 (pyright version 1.1.408, commit 138238b4) starting
+2026-06-09 04:33:28.460 [info] (9085): Starting service instance "mi_biblioteca" for workspace "/home/alumnos/mi_biblioteca"
+2026-06-09 04:33:29.617 [info] (9085): Loading background bundle file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/copilot-background.bundle.js into file:///home/alumnos/mi_biblioteca...
+2026-06-09 04:33:29.720 [info] (9085): Starting Mcp server id:46606 ...
+2026-06-09 04:33:29.771 [info] (9085): FG(mi_biblioteca): Setting environmentName for service "mi_biblioteca": "3.13.9 (venv venv)"
+2026-06-09 04:33:29.772 [info] (9085): FG(mi_biblioteca): Setting pythonPath for service "mi_biblioteca": "/home/alumnos/venv/bin/python"
+2026-06-09 04:33:29.772 [info] (9085): FG(mi_biblioteca): No include entries specified; assuming /home/alumnos/mi_biblioteca
+2026-06-09 04:33:29.774 [info] (9085): FG(mi_biblioteca): Auto-excluding **/node_modules
+2026-06-09 04:33:29.774 [info] (9085): FG(mi_biblioteca): Auto-excluding **/__pycache__
+2026-06-09 04:33:29.774 [info] (9085): FG(mi_biblioteca): Auto-excluding **/.*
+2026-06-09 04:33:29.812 [info] (9085): FG(mi_biblioteca): Assuming Python version 3.13.9.final.0
+2026-06-09 04:33:29.892 [info] (9085): [Editable Installs] Starting dynamic pth file resolution for Python: /home/alumnos/venv/bin/python
+2026-06-09 04:33:29.907 [info] (9085): [Editable Installs] No sandbox available for Python /home/alumnos/venv/bin/python. Dynamic pth file resolution requires Python 3.13 or later.
+2026-06-09 04:33:29.923 [info] (9085): FG(mi_biblioteca): Found 5 source files
+2026-06-09 04:33:29.947 [info] (9085): Settings have not changed. Skipping update.
+2026-06-09 04:33:30.314 [info] (9085): PQ(mi_biblioteca): Priority queue background worker(2) root directory: file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist
+2026-06-09 04:33:30.316 [info] (9085): PQ(mi_biblioteca): Priority queue background worker(2) started
+2026-06-09 04:35:55.093 [info] (9085): FG(mi_biblioteca): IDX(mi_biblioteca): Indexer background runner(3) root directory: file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist (index)
+2026-06-09 04:35:55.093 [info] (9085): FG(mi_biblioteca): IDX(mi_biblioteca): Indexing(3) started
+2026-06-09 04:35:55.831 [info] (9085): FG(mi_biblioteca): IDX(mi_biblioteca): scanned(3) 31 files over 1 exec env
+2026-06-09 04:35:56.195 [info] (9085): FG(mi_biblioteca): IDX(mi_biblioteca): indexed(3) 31 files over 1 exec env
+2026-06-09 04:35:56.203 [info] (9085): FG(mi_biblioteca): IDX(mi_biblioteca): Indexing finished(3).
+2026-06-09 04:36:00.363 [info] (9085): Starting service instance "<default>" for workspace ""
+2026-06-09 04:36:00.364 [info] (9085): Loading background bundle file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/copilot-background.bundle.js into ...
+2026-06-09 04:36:00.414 [info] (9085): FG(<default>): Setting environmentName for service "<default>": "3.13.9 (venv venv)"
+2026-06-09 04:36:00.414 [info] (9085): FG(<default>): Setting pythonPath for service "<default>": "/home/alumnos/venv/bin/python"
+2026-06-09 04:36:00.415 [info] (9085): FG(<default>): No include entries specified; assuming /<default workspace root>
+2026-06-09 04:36:00.415 [info] (9085): FG(<default>): Auto-excluding **/node_modules
+2026-06-09 04:36:00.415 [info] (9085): FG(<default>): Auto-excluding **/__pycache__
+2026-06-09 04:36:00.415 [info] (9085): FG(<default>): Auto-excluding **/.*
+2026-06-09 04:36:00.441 [info] (9085): FG(<default>): Assuming Python version 3.13.9.final.0
+2026-06-09 04:36:00.562 [error] (9085): FG(<default>): File or directory "/<default workspace root>" does not exist.
+2026-06-09 04:36:00.562 [info] (9085): FG(<default>): No source files found.
+2026-06-09 04:36:00.861 [info] (9085): PQ(<default>): Priority queue background worker(5) root directory: file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist
+2026-06-09 04:36:00.862 [info] (9085): PQ(<default>): Priority queue background worker(5) started
+2026-06-09 04:37:51.622 [info] (9085): FG(mi_biblioteca): IDX(mi_biblioteca): Indexer background runner(6) root directory: file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist (refresh)
+2026-06-09 04:37:51.622 [info] (9085): FG(mi_biblioteca): IDX(mi_biblioteca): Indexing(6) started
+2026-06-09 04:37:52.307 [info] (9085): FG(mi_biblioteca): IDX(mi_biblioteca): scanned(6) 32 files over 1 exec env
+2026-06-09 04:37:52.620 [info] (9085): FG(mi_biblioteca): IDX(mi_biblioteca): indexed(6) 32 files over 1 exec env
+2026-06-09 04:37:52.630 [info] (9085): FG(mi_biblioteca): IDX(mi_biblioteca): Indexing finished(6).
+2026-06-09 04:45:32.853 [info] Client: Pylance client (2026.2.1) started with python extension (2026.4.0)
+2026-06-09 04:45:33.349 [info] (10814): Server root directory: file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist
+2026-06-09 04:45:33.349 [info] (10814): Pylance language server 2026.2.1 (pyright version 1.1.408, commit 138238b4) starting
+2026-06-09 04:45:33.359 [info] (10814): Starting service instance "mi_biblioteca" for workspace "/home/alumnos/mi_biblioteca"
+2026-06-09 04:45:33.362 [info] (10814): Starting service instance "estudiantes" for workspace "/home/alumnos/estudiantes"
+2026-06-09 04:45:34.301 [info] (10814): Loading background bundle file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/copilot-background.bundle.js into file:///home/alumnos/mi_biblioteca...
+2026-06-09 04:45:34.302 [info] (10814): Loading background bundle file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/copilot-background.bundle.js into file:///home/alumnos/estudiantes...
+2026-06-09 04:45:34.898 [info] (10814): PQ(estudiantes): Priority queue background worker(4) root directory: file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist
+2026-06-09 04:45:34.898 [info] (10814): PQ(estudiantes): Priority queue background worker(4) started
+2026-06-09 04:45:34.919 [info] (10814): FG(mi_biblioteca): Setting environmentName for service "mi_biblioteca": "3.13.9 (venv venv)"
+2026-06-09 04:45:34.919 [info] (10814): FG(mi_biblioteca): Setting pythonPath for service "mi_biblioteca": "/home/alumnos/venv/bin/python"
+2026-06-09 04:45:34.920 [info] (10814): FG(mi_biblioteca): No include entries specified; assuming /home/alumnos/mi_biblioteca
+2026-06-09 04:45:34.920 [info] (10814): FG(mi_biblioteca): Auto-excluding **/node_modules
+2026-06-09 04:45:34.921 [info] (10814): FG(mi_biblioteca): Auto-excluding **/__pycache__
+2026-06-09 04:45:34.921 [info] (10814): FG(mi_biblioteca): Auto-excluding **/.*
+2026-06-09 04:45:34.949 [info] (10814): FG(mi_biblioteca): Assuming Python version 3.13.9.final.0
+2026-06-09 04:45:35.014 [info] (10814): [Editable Installs] Starting dynamic pth file resolution for Python: /home/alumnos/venv/bin/python
+2026-06-09 04:45:35.025 [info] (10814): [Editable Installs] No sandbox available for Python /home/alumnos/venv/bin/python. Dynamic pth file resolution requires Python 3.13 or later.
+2026-06-09 04:45:35.035 [info] (10814): FG(mi_biblioteca): Found 5 source files
+2026-06-09 04:45:35.046 [info] (10814): PQ(mi_biblioteca): Priority queue background worker(2) root directory: file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist
+2026-06-09 04:45:35.047 [info] (10814): PQ(mi_biblioteca): Priority queue background worker(2) started
+2026-06-09 04:45:35.047 [info] (10814): Settings have not changed. Skipping update.
+2026-06-09 04:45:35.048 [info] (10814): Starting Mcp server id:41996 ...
+2026-06-09 04:45:35.071 [info] (10814): FG(estudiantes): Setting environmentName for service "estudiantes": "3.13.9 (venv venv)"
+2026-06-09 04:45:35.072 [info] (10814): FG(estudiantes): Setting pythonPath for service "estudiantes": "/home/alumnos/venv/bin/python"
+2026-06-09 04:45:35.072 [info] (10814): FG(estudiantes): No include entries specified; assuming /home/alumnos/estudiantes
+2026-06-09 04:45:35.072 [info] (10814): FG(estudiantes): Auto-excluding **/node_modules
+2026-06-09 04:45:35.072 [info] (10814): FG(estudiantes): Auto-excluding **/__pycache__
+2026-06-09 04:45:35.072 [info] (10814): FG(estudiantes): Auto-excluding **/.*
+2026-06-09 04:45:35.096 [info] (10814): FG(estudiantes): Assuming Python version 3.13.9.final.0
+2026-06-09 04:45:35.196 [info] (10814): FG(estudiantes): Found 7 source files
+2026-06-09 04:45:35.204 [info] (10814): Settings have not changed. Skipping update.
+2026-06-09 04:45:35.204 [info] (10814): Starting service instance "<default>" for workspace ""
+2026-06-09 04:45:35.204 [info] (10814): Loading background bundle file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist/copilot-background.bundle.js into ...
+2026-06-09 04:45:35.493 [info] (10814): FG(<default>): Setting environmentName for service "<default>": "3.13.9 (venv venv)"
+2026-06-09 04:45:35.493 [info] (10814): FG(<default>): Setting pythonPath for service "<default>": "/home/alumnos/venv/bin/python"
+2026-06-09 04:45:35.493 [info] (10814): FG(<default>): No include entries specified; assuming /<default workspace root>
+2026-06-09 04:45:35.493 [info] (10814): FG(<default>): Auto-excluding **/node_modules
+2026-06-09 04:45:35.493 [info] (10814): FG(<default>): Auto-excluding **/__pycache__
+2026-06-09 04:45:35.493 [info] (10814): FG(<default>): Auto-excluding **/.*
+2026-06-09 04:45:35.528 [info] (10814): FG(<default>): Assuming Python version 3.13.9.final.0
+2026-06-09 04:45:35.658 [error] (10814): FG(<default>): File or directory "/<default workspace root>" does not exist.
+2026-06-09 04:45:35.658 [info] (10814): FG(<default>): No source files found.
+2026-06-09 04:45:36.149 [error] (10814): PQ(estudiantes): Task with priority encountered an error: Error: request cancelled
+2026-06-09 04:45:36.150 [info] (10814): FG(mi_biblioteca): IDX(mi_biblioteca): Indexer background runner(5) root directory: file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist (index)
+2026-06-09 04:45:36.150 [info] (10814): FG(mi_biblioteca): IDX(mi_biblioteca): Indexing(5) started
+2026-06-09 04:45:36.150 [info] (10814): PQ(<default>): Priority queue background worker(7) root directory: file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist
+2026-06-09 04:45:36.150 [info] (10814): PQ(<default>): Priority queue background worker(7) started
+2026-06-09 04:45:37.052 [info] (10814): FG(mi_biblioteca): IDX(mi_biblioteca): scanned(5) 32 files over 1 exec env
+2026-06-09 04:45:37.254 [info] (10814): FG(mi_biblioteca): IDX(mi_biblioteca): indexed(5) 32 files over 1 exec env
+2026-06-09 04:45:37.621 [info] (10814): FG(mi_biblioteca): IDX(mi_biblioteca): scanned(5) 32 files over 1 exec env
+2026-06-09 04:45:38.026 [info] (10814): FG(mi_biblioteca): IDX(mi_biblioteca): indexed(5) 32 files over 1 exec env
+2026-06-09 04:45:38.029 [info] (10814): FG(mi_biblioteca): IDX(mi_biblioteca): Indexing finished(5).
+2026-06-09 04:49:10.265 [info] (10814): FG(estudiantes): Found 8 source files
+2026-06-09 05:00:46.777 [info] (10814): FG(estudiantes): Found 8 source files
+2026-06-09 05:05:27.130 [info] (10814): FG(estudiantes): Found 9 source files
+2026-06-09 05:28:20.848 [info] (10814): FG(estudiantes): Setting environmentName for service "estudiantes": "3.12.3 (global)"
+2026-06-09 05:28:20.848 [info] (10814): FG(estudiantes): Setting pythonPath for service "estudiantes": "/usr/bin/python3"
+2026-06-09 05:28:20.848 [info] (10814): FG(estudiantes): No include entries specified; assuming /home/alumnos/estudiantes
+2026-06-09 05:28:20.848 [info] (10814): FG(estudiantes): Auto-excluding **/node_modules
+2026-06-09 05:28:20.848 [info] (10814): FG(estudiantes): Auto-excluding **/__pycache__
+2026-06-09 05:28:20.848 [info] (10814): FG(estudiantes): Auto-excluding **/.*
+2026-06-09 05:28:20.877 [info] (10814): FG(estudiantes): Assuming Python version 3.12.3.final.0
+2026-06-09 05:28:20.940 [info] (10814): [Editable Installs] Starting dynamic pth file resolution for Python: /usr/bin/python3
+2026-06-09 05:28:20.956 [info] (10814): [Editable Installs] No sandbox available for Python /usr/bin/python3. Dynamic pth file resolution requires Python 3.13 or later.
+2026-06-09 05:28:21.056 [info] (10814): FG(estudiantes): Found 9 source files
+2026-06-09 05:28:21.086 [info] (10814): Settings have not changed. Skipping update.
+2026-06-09 05:28:21.086 [info] (10814): Settings have not changed. Skipping update.
+2026-06-09 05:28:21.663 [info] (10814): FG(estudiantes): IDX(estudiantes): Indexer background runner(8) root directory: file:///home/alumnos/.vscode/extensions/ms-python.vscode-pylance-2026.2.1/dist (index)
+2026-06-09 05:28:21.663 [info] (10814): FG(estudiantes): IDX(estudiantes): Indexing(8) started
+2026-06-09 05:28:22.002 [info] (10814): FG(estudiantes): IDX(estudiantes): scanned(8) 92 files over 1 exec env
+2026-06-09 05:28:23.152 [info] (10814): FG(estudiantes): IDX(estudiantes): indexed(8) 92 files over 1 exec env
+2026-06-09 05:28:23.173 [info] (10814): FG(estudiantes): IDX(estudiantes): Indexing finished(8).

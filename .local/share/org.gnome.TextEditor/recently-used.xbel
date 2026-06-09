@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///etc/crontab" added="2026-04-21T18:50:23.147866Z" modified="2026-04-22T14:32:52.425950Z" visited="2026-04-22T09:30:31.112229-05">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-04-22T14:32:52.425949Z" count="10"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/TMP/CONGELAR%20robusto.txt" added="2026-04-27T16:53:03.462199Z" modified="2026-04-27T16:55:04.461940Z" visited="2026-04-27T11:54:26.206390-05">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-04-27T16:55:04.461938Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/TMP/DESCONGELAR%20robusto.txt" added="2026-04-27T16:54:29.462224Z" modified="2026-04-27T16:55:04.461935Z" visited="2026-04-27T11:54:26.204038-05">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-04-27T16:55:04.461934Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/alumnos/TMP/GRUBFIX%20robusto.txt" added="2026-04-27T16:55:04.461921Z" modified="2026-04-27T16:55:04.461928Z" visited="2026-04-27T11:55:01.391450-05">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="gnome-text-editor" exec="&apos;gnome-text-editor %u&apos;" modified="2026-04-27T16:55:04.461924Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>
